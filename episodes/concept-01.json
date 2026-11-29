@@ -5,8 +5,8 @@
   "captionWidth": 900,
   "titleBox": {
     "en": "Should I Change My Brand Concept?",
-    "ko": "콘셉트, 바꿔도 될까?",
-    "top": 400,
+    "ko": "컨셉, 바꿔도 될까?",
+    "top": 425,
     "hideAfter": 3.5
   },
   "captions": [
@@ -21,7 +21,7 @@
       "start": 2.8,
       "end": 8.55,
       "big": "\"Is this the right concept,\nthe right market for me?\"",
-      "sub": "\"이 콘셉트, 이 시장이 나한테 맞나?\"",
+      "sub": "\"이 컨셉, 이 시장이 나한테 맞나?\"",
       "dot": false
     },
     {
@@ -75,5 +75,10 @@
     }
   ],
   "pops": [],
-  "overlayEnd": 39.9
+  "overlayEnd": 39.9,
+  "credit": {
+    "text": "성수 웰니스 마켓 포럼 · 김한규 & 주언규\n'컨텐츠는 어떻게 비즈니스가 되는가'",
+    "until": 39.9,
+    "top": 340
+  }
 }

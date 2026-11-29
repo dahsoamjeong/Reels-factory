@@ -230,7 +230,7 @@ const Scatter = ({texts, font, durationInFrames, st}) => {
   );
 };
 
-export const Reel = ({video, style = 'A', font, seriesTitle, episode, episodeTitle, titleBox, captionWidth = 900, captionTop, captions = [], pops = [], hideTag, overlayEnd}) => {
+export const Reel = ({video, style = 'A', font, seriesTitle, episode, episodeTitle, titleBox, captionWidth = 900, captionTop, captions = [], pops = [], hideTag, overlayEnd, credit}) => {
   const {fps} = useVideoConfig();
   const st = withFont(STYLES[style] || STYLES.A, font);
   const f = (sec) => Math.round(sec * fps);
@@ -242,6 +242,13 @@ export const Reel = ({video, style = 'A', font, seriesTitle, episode, episodeTit
       <Sequence durationInFrames={overlayEnd ? f(overlayEnd) : undefined} layout="none">
         <AbsoluteFill style={{background: 'linear-gradient(to bottom,rgba(0,0,0,.5) 0,rgba(0,0,0,.2) 12%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 45%,rgba(0,0,0,.5) 60%,rgba(0,0,0,.55) 80%,rgba(0,0,0,.3) 100%)'}} />
       </Sequence>
+      {credit && (
+        <Sequence durationInFrames={credit.until ? f(credit.until) : undefined} layout="none">
+          <div style={{position: 'absolute', top: credit.top || 342, left: 60, right: 60, textAlign: 'center', color: BRAND.white,
+            fontFamily: 'Pretendard', fontWeight: 600, fontSize: 26, lineHeight: 1.35, opacity: 0.85, whiteSpace: 'pre-line',
+            textShadow: '0 1px 3px rgba(0,0,0,.6)'}}>{credit.text}</div>
+        </Sequence>
+      )}
       {hideTag ? null : titleBox ? <TitleBox {...titleBox} /> : <SeriesTag title={seriesTitle} episode={episode} episodeTitle={episodeTitle} styleName={style} st={st} />}
       {pops.map((p, i) => {
         const d = f(p.end - p.start);
