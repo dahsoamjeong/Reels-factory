@@ -231,26 +231,32 @@ const Scatter = ({texts, font, durationInFrames, st}) => {
 };
 
 // 마지막 장면 문구: 위(천장 쪽)와 아래(다리 쪽)에 나눠서, 얼굴을 가리지 않게
-const EndText = ({topSmall, topBig, bottomBig, bottomSmall, top = 345, bottom = 420}) => {
+const EndText = ({topSmall, topBig, bottomBig, bottomSmall, top = 345, bottom = 400, bottomSmallFirst}) => {
   const frame = useCurrentFrame();
-  const o = interpolate(frame, [0, 10], [0, 1], clamp);
-  const sh = '0 2px 6px rgba(0,0,0,.55), 0 4px 24px rgba(0,0,0,.5)';
+  const o = interpolate(frame, [0, 8], [0, 1], clamp);
+  const box = {display: 'inline-block', background: 'rgba(12,12,12,.72)', borderRadius: 18, padding: '22px 36px 26px', maxWidth: 940};
+  const small = {fontWeight: 700, fontSize: 40, lineHeight: 1.3, opacity: 0.9};
   return (
-    <AbsoluteFill style={{opacity: o, color: BRAND.white, textAlign: 'center', fontFamily: 'Pretendard', textShadow: sh}}>
-      <div style={{position: 'absolute', top, left: 60, right: 60}}>
-        <Img src={staticFile(BRAND.logoWhite)} style={{height: 26, width: 'auto', marginBottom: 22, filter: 'drop-shadow(0 2px 6px rgba(0,0,0,.6))'}} />
-        {topSmall && <div style={{fontWeight: 700, fontSize: 38, marginBottom: 10}}>{topSmall}</div>}
-        <div style={{fontWeight: 900, fontSize: 68, lineHeight: 1.15, whiteSpace: 'pre-line'}}>{topBig}</div>
+    <AbsoluteFill style={{opacity: o, color: BRAND.white, textAlign: 'center', fontFamily: 'Pretendard'}}>
+      <div style={{position: 'absolute', top, left: 40, right: 40}}>
+        <div style={box}>
+          <Img src={staticFile(BRAND.logoWhite)} style={{height: 26, width: 'auto', marginBottom: 16}} />
+          {topSmall && <div style={{...small, marginBottom: 10}}>{topSmall}</div>}
+          <div style={{fontWeight: 900, fontSize: 76, lineHeight: 1.22, letterSpacing: '-0.02em', whiteSpace: 'pre-line'}}>{topBig}</div>
+        </div>
       </div>
-      <div style={{position: 'absolute', bottom, left: 60, right: 60}}>
-        <div style={{fontWeight: 900, fontSize: 52, lineHeight: 1.15, whiteSpace: 'pre-line'}}>{bottomBig}<Dot /></div>
-        {bottomSmall && <div style={{fontWeight: 700, fontSize: 36, marginTop: 12, whiteSpace: 'pre-line'}}>{bottomSmall}</div>}
+      <div style={{position: 'absolute', bottom, left: 40, right: 40}}>
+        <div style={box}>
+          {bottomSmallFirst && bottomSmall && <div style={{...small, marginBottom: 10}}>{bottomSmall}</div>}
+          <div style={{fontWeight: 900, fontSize: 62, lineHeight: 1.2, letterSpacing: '-0.02em', whiteSpace: 'pre-line'}}>{bottomBig}<Dot /></div>
+          {!bottomSmallFirst && bottomSmall && <div style={{...small, fontSize: 36, marginTop: 12}}>{bottomSmall}</div>}
+        </div>
       </div>
     </AbsoluteFill>
   );
 };
 
-export const Reel = ({video, style = 'A', font, seriesTitle, episode, episodeTitle, titleBox, captionWidth = 900, captionTop, captions = [], pops = [], hideTag, overlayEnd, credit, endText}) => {
+export const Reel = ({video, style = 'A', font, seriesTitle, episode, episodeTitle, titleBox, captionWidth = 900, captionTop, captions = [], pops = [], hideTag, overlayEnd, credit, endText, textCards = []}) => {
   const {fps} = useVideoConfig();
   const st = withFont(STYLES[style] || STYLES.A, font);
   const f = (sec) => Math.round(sec * fps);
@@ -263,18 +269,19 @@ export const Reel = ({video, style = 'A', font, seriesTitle, episode, episodeTit
         <AbsoluteFill style={{background: 'linear-gradient(to bottom,rgba(0,0,0,.5) 0,rgba(0,0,0,.2) 12%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 45%,rgba(0,0,0,.5) 60%,rgba(0,0,0,.55) 80%,rgba(0,0,0,.3) 100%)'}} />
       </Sequence>
       {credit && (
-        <Sequence durationInFrames={credit.until ? f(credit.until) : undefined} layout="none">
+        <Sequence from={f(credit.from || 0)} durationInFrames={credit.until ? f(credit.until - (credit.from || 0)) : undefined} layout="none">
           <div style={{position: 'absolute', top: credit.top || 342, left: 60, right: 60, textAlign: 'center', color: BRAND.white,
-            fontFamily: 'Pretendard', fontWeight: 600, fontSize: 26, lineHeight: 1.35, opacity: 0.85, whiteSpace: 'pre-line',
-            textShadow: '0 1px 3px rgba(0,0,0,.6)'}}>{credit.text}</div>
+            fontFamily: 'Pretendard', fontWeight: 700, fontSize: credit.size || 26, lineHeight: 1.35, whiteSpace: 'pre-line'}}>
+            <span style={{display: 'inline-block', background: 'rgba(10,10,10,.6)', padding: '8px 22px 10px', borderRadius: 10}}>{credit.text}</span>
+          </div>
         </Sequence>
       )}
-      {endText && (
-        <Sequence from={f(endText.start)} layout="none">
-          <EndText {...endText} />
+      {[...(endText ? [endText] : []), ...textCards].map((t, i) => (
+        <Sequence key={'t' + i} from={f(t.start)} durationInFrames={t.end ? f(t.end - t.start) : undefined} layout="none">
+          <EndText {...t} />
         </Sequence>
-      )}
-      {hideTag ? null : titleBox ? <TitleBox {...titleBox} /> : <SeriesTag title={seriesTitle} episode={episode} episodeTitle={episodeTitle} styleName={style} st={st} />}
+      ))}
+      {hideTag ? null : titleBox ? <Sequence from={f(titleBox.from || 0)} layout="none"><TitleBox {...titleBox} /></Sequence> : <SeriesTag title={seriesTitle} episode={episode} episodeTitle={episodeTitle} styleName={style} st={st} />}
       {pops.map((p, i) => {
         const d = f(p.end - p.start);
         return (
