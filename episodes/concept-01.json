@@ -13,7 +13,7 @@
     {
       "start": 0.0,
       "end": 2.75,
-      "big": "Just launched your brand?",
+      "big": "Just launched\nyour brand?",
       "sub": "이제 막 브랜드를 창업하셨다면",
       "dot": false
     },
@@ -41,14 +41,14 @@
     {
       "start": 16.1,
       "end": 22.45,
-      "big": "We feel our brand is\ncrystal clear to everyone.",
+      "big": "We feel our brand\nis crystal clear.",
       "sub": "우리 브랜드가 확실히 각인됐다고 느끼죠",
       "dot": false
     },
     {
       "start": 22.5,
       "end": 27.45,
-      "big": "Great product, great story…\nwe love it.",
+      "big": "Great product,\ngreat story… we love it.",
       "sub": "좋은 제품, 좋은 스토리… 만족스럽잖아요",
       "dot": false
     },
@@ -69,7 +69,7 @@
     {
       "start": 37.7,
       "end": 39.73,
-      "big": "That's why you have to\nkeep at it for a long time.",
+      "big": "So the key is\nto keep going.",
       "sub": "그래서 오래 꾸준히 해야 돼요",
       "dot": false
     }
