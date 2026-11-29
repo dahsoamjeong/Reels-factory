@@ -230,7 +230,27 @@ const Scatter = ({texts, font, durationInFrames, st}) => {
   );
 };
 
-export const Reel = ({video, style = 'A', font, seriesTitle, episode, episodeTitle, titleBox, captionWidth = 900, captionTop, captions = [], pops = [], hideTag, overlayEnd, credit}) => {
+// 마지막 장면 문구: 위(천장 쪽)와 아래(다리 쪽)에 나눠서, 얼굴을 가리지 않게
+const EndText = ({topSmall, topBig, bottomBig, bottomSmall, top = 345, bottom = 420}) => {
+  const frame = useCurrentFrame();
+  const o = interpolate(frame, [0, 10], [0, 1], clamp);
+  const sh = '0 2px 6px rgba(0,0,0,.55), 0 4px 24px rgba(0,0,0,.5)';
+  return (
+    <AbsoluteFill style={{opacity: o, color: BRAND.white, textAlign: 'center', fontFamily: 'Pretendard', textShadow: sh}}>
+      <div style={{position: 'absolute', top, left: 60, right: 60}}>
+        <Img src={staticFile(BRAND.logoWhite)} style={{height: 26, width: 'auto', marginBottom: 22, filter: 'drop-shadow(0 2px 6px rgba(0,0,0,.6))'}} />
+        {topSmall && <div style={{fontWeight: 700, fontSize: 38, marginBottom: 10}}>{topSmall}</div>}
+        <div style={{fontWeight: 900, fontSize: 68, lineHeight: 1.15, whiteSpace: 'pre-line'}}>{topBig}</div>
+      </div>
+      <div style={{position: 'absolute', bottom, left: 60, right: 60}}>
+        <div style={{fontWeight: 900, fontSize: 52, lineHeight: 1.15, whiteSpace: 'pre-line'}}>{bottomBig}<Dot /></div>
+        {bottomSmall && <div style={{fontWeight: 700, fontSize: 36, marginTop: 12, whiteSpace: 'pre-line'}}>{bottomSmall}</div>}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const Reel = ({video, style = 'A', font, seriesTitle, episode, episodeTitle, titleBox, captionWidth = 900, captionTop, captions = [], pops = [], hideTag, overlayEnd, credit, endText}) => {
   const {fps} = useVideoConfig();
   const st = withFont(STYLES[style] || STYLES.A, font);
   const f = (sec) => Math.round(sec * fps);
@@ -247,6 +267,11 @@ export const Reel = ({video, style = 'A', font, seriesTitle, episode, episodeTit
           <div style={{position: 'absolute', top: credit.top || 342, left: 60, right: 60, textAlign: 'center', color: BRAND.white,
             fontFamily: 'Pretendard', fontWeight: 600, fontSize: 26, lineHeight: 1.35, opacity: 0.85, whiteSpace: 'pre-line',
             textShadow: '0 1px 3px rgba(0,0,0,.6)'}}>{credit.text}</div>
+        </Sequence>
+      )}
+      {endText && (
+        <Sequence from={f(endText.start)} layout="none">
+          <EndText {...endText} />
         </Sequence>
       )}
       {hideTag ? null : titleBox ? <TitleBox {...titleBox} /> : <SeriesTag title={seriesTitle} episode={episode} episodeTitle={episodeTitle} styleName={style} st={st} />}

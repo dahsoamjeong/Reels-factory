@@ -1,7 +1,7 @@
 {
   "video": "concept-01.mp4",
   "style": "B",
-  "durationSec": 44.77,
+  "durationSec": 46.83,
   "captionWidth": 900,
   "titleBox": {
     "en": "Should I Change My Brand Concept?",
@@ -75,10 +75,16 @@
     }
   ],
   "pops": [],
-  "overlayEnd": 39.9,
   "credit": {
     "text": "성수 웰니스 마켓 포럼 · 김한규 & 주언규\n'컨텐츠는 어떻게 비즈니스가 되는가'",
     "until": 39.9,
     "top": 340
+  },
+  "endText": {
+    "start": 40.03,
+    "topSmall": "Now teaching in English, too",
+    "topBig": "외국인 대상\n웰니스 클래스도 해요",
+    "bottomBig": "English-Speaking\nBarre Instructor",
+    "bottomSmall": "Wellness Barre Classes in English · DM for classes"
   }
 }
