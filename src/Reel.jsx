@@ -171,7 +171,7 @@ export const TitleBox = ({en, ko, top = 290, hideAfter, series}) => {
 };
 
 // 기본 자막: 작은 줄 + 큰 줄 + 영어 번역
-const Caption = ({small, big, en, font, dot = true, durationInFrames, st, width = 900, top = 1130}) => {
+const Caption = ({small, big, en, sub, font, dot = true, durationInFrames, st, width = 900, top = 1130}) => {
   const frame = useCurrentFrame();
   const enter = interpolate(frame, [0, 6], [0, 1], clamp);
   const exit = interpolate(frame, [durationInFrames - 4, durationInFrames], [1, 0], clamp);
@@ -183,6 +183,7 @@ const Caption = ({small, big, en, font, dot = true, durationInFrames, st, width 
     }}>
       {small && <div style={{fontFamily: st.koFont, ...st.small, opacity: 0.95}}><HL text={small} /></div>}
       <div style={{fontFamily: st.koFont, ...st.big, ...accent(font)}}>{dot ? <WithDot text={big} /> : <HL text={big} />}</div>
+      {sub && <div style={{fontFamily: st.koFont, ...st.small, fontSize: 40, opacity: 0.92, marginTop: 8}}><HL text={sub} /></div>}
       {en && <div style={{fontFamily: st.enFont, ...st.en, opacity: 0.85}}>{en}</div>}
     </div>
   );
@@ -229,7 +230,7 @@ const Scatter = ({texts, font, durationInFrames, st}) => {
   );
 };
 
-export const Reel = ({video, style = 'A', font, seriesTitle, episode, episodeTitle, titleBox, captionWidth = 900, captionTop, captions = [], pops = [], hideTag}) => {
+export const Reel = ({video, style = 'A', font, seriesTitle, episode, episodeTitle, titleBox, captionWidth = 900, captionTop, captions = [], pops = [], hideTag, overlayEnd}) => {
   const {fps} = useVideoConfig();
   const st = withFont(STYLES[style] || STYLES.A, font);
   const f = (sec) => Math.round(sec * fps);
@@ -237,7 +238,10 @@ export const Reel = ({video, style = 'A', font, seriesTitle, episode, episodeTit
     <AbsoluteFill style={{background: '#000', fontFamily: 'Pretendard, sans-serif'}}>
       <style>{fontCss}</style>
       <OffthreadVideo src={staticFile(video)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-      <AbsoluteFill style={{background: 'linear-gradient(to bottom,rgba(0,0,0,.5) 0,rgba(0,0,0,.2) 12%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 45%,rgba(0,0,0,.5) 60%,rgba(0,0,0,.55) 80%,rgba(0,0,0,.3) 100%)'}} />
+      {/* overlayEnd(초)를 주면 그 시점까지만 자막용 그늘을 깔고 이후(마지막 카드 등)는 원본 그대로 */}
+      <Sequence durationInFrames={overlayEnd ? f(overlayEnd) : undefined} layout="none">
+        <AbsoluteFill style={{background: 'linear-gradient(to bottom,rgba(0,0,0,.5) 0,rgba(0,0,0,.2) 12%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 45%,rgba(0,0,0,.5) 60%,rgba(0,0,0,.55) 80%,rgba(0,0,0,.3) 100%)'}} />
+      </Sequence>
       {hideTag ? null : titleBox ? <TitleBox {...titleBox} /> : <SeriesTag title={seriesTitle} episode={episode} episodeTitle={episodeTitle} styleName={style} st={st} />}
       {pops.map((p, i) => {
         const d = f(p.end - p.start);

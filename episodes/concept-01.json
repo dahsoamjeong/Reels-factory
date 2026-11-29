@@ -1,0 +1,79 @@
+{
+  "video": "concept-01.mp4",
+  "style": "B",
+  "durationSec": 44.77,
+  "captionWidth": 900,
+  "titleBox": {
+    "en": "Should I Change My Brand Concept?",
+    "ko": "콘셉트, 바꿔도 될까?",
+    "top": 400,
+    "hideAfter": 3.5
+  },
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 2.75,
+      "big": "Just launched your brand?",
+      "sub": "이제 막 브랜드를 창업하셨다면",
+      "dot": false
+    },
+    {
+      "start": 2.8,
+      "end": 8.55,
+      "big": "\"Is this the right concept,\nthe right market for me?\"",
+      "sub": "\"이 콘셉트, 이 시장이 나한테 맞나?\"",
+      "dot": false
+    },
+    {
+      "start": 8.6,
+      "end": 12.25,
+      "big": "Most of us start\nwithout being sure.",
+      "sub": "확신 없이 시작하는 경우가 많아요",
+      "dot": false
+    },
+    {
+      "start": 12.3,
+      "end": 16.05,
+      "big": "It's the same at work.",
+      "sub": "회사 생활에서도 비슷해요",
+      "dot": false
+    },
+    {
+      "start": 16.1,
+      "end": 22.45,
+      "big": "We feel our brand is\ncrystal clear to everyone.",
+      "sub": "우리 브랜드가 확실히 각인됐다고 느끼죠",
+      "dot": false
+    },
+    {
+      "start": 22.5,
+      "end": 27.45,
+      "big": "Great product, great story…\nwe love it.",
+      "sub": "좋은 제품, 좋은 스토리… 만족스럽잖아요",
+      "dot": false
+    },
+    {
+      "start": 27.5,
+      "end": 34.05,
+      "big": "We worry changing it\nwill confuse customers.",
+      "sub": "그래서 바꾸면 고객이 혼란스러울까 봐 걱정하죠",
+      "dot": false
+    },
+    {
+      "start": 34.1,
+      "end": 37.65,
+      "big": "But honestly, customers\n{{don't care that much.}}",
+      "sub": "근데 생각보다 고객들은 우리한테 관심이 없어요",
+      "dot": false
+    },
+    {
+      "start": 37.7,
+      "end": 39.73,
+      "big": "That's why you have to\nkeep at it for a long time.",
+      "sub": "그래서 오래 꾸준히 해야 돼요",
+      "dot": false
+    }
+  ],
+  "pops": [],
+  "overlayEnd": 39.9
+}

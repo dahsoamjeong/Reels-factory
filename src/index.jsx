@@ -5,6 +5,7 @@ import {Cover} from './Cover';
 import {Narration} from './Narration';
 import {TalkCover} from './TalkCover';
 import {QuickReel} from './QuickReel';
+import {EndCard} from './EndCard';
 import sample from '../episodes/sample.json';
 
 const Root = () => (
@@ -24,6 +25,7 @@ const Root = () => (
     durationInFrames={300} defaultProps={{video: 'barre-01.mp4', bg: 'barre-01-first.jpg', videoSec: 10, comments: []}}
     calculateMetadata={({props}) => ({durationInFrames: Math.round(((props.introSec ?? 4.5) + props.videoSec) * 30)})}
   />
+  <Still id="EndCard" component={EndCard} width={1080} height={1920} defaultProps={{image: 'endcard-barre.jpg', topBig: '', bottomBig: ''}} />
   <Still id="TalkCover" component={TalkCover} width={1080} height={1920}
     defaultProps={{image: 'cover-talk-01.jpg', title: '웰니스 사업가도\n본인 웰니스가 어려워'}} />
   </>
