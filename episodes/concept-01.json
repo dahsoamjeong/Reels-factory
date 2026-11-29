@@ -88,26 +88,24 @@
     {
       "start": 0.0,
       "end": 3.1,
-      "topSmall": "지금까지 소밍랩은",
-      "topBig": "바레 + 글쓰기",
-      "bottomBig": "영어로 수업하는\n바레 강사",
-      "bottomSmall": "여기에 더해",
-      "bottomSmallFirst": true
+      "pre": "지금까지 소밍랩은",
+      "title": "바레 + 글쓰기",
+      "mid": "여기에 더해",
+      "title2": "영어로 수업하는\n바레 강사"
     },
     {
       "start": 3.15,
       "end": 6.4,
-      "topSmall": "I teach barre in English",
-      "topBig": "외국인 대상\n웰니스 프로그램을\n하고 싶어요",
-      "bottomBig": "저는 영어로 수업하는\n바레 강사니까요",
-      "bottomSmall": ""
+      "title": "외국인 대상\n웰니스 프로그램을\n하고 싶어요",
+      "note": "저는 영어로 수업하는 바레 강사니까요",
+      "en": "I teach barre in English"
     },
     {
       "start": 46.33,
-      "topSmall": "English-Speaking Barre Instructor",
-      "topBig": "외국인 대상\n바레·웰니스 클래스",
-      "bottomBig": "Hotels · Travel Agencies\nGlobal Companies",
-      "bottomSmall": "호텔 · 여행사 · 외국계 기업 협업 DM 주세요"
+      "pre": "English-Speaking Barre Instructor",
+      "title": "외국인 대상\n바레·웰니스 클래스",
+      "note": "호텔 · 여행사 · 외국계 기업\n협업 DM 주세요",
+      "en": "Hotels · Travel Agencies · Global Companies"
     }
   ]
 }
