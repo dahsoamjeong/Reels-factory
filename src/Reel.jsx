@@ -232,7 +232,7 @@ const Scatter = ({texts, font, durationInFrames, st}) => {
 
 // 마지막 장면 문구: 위(천장 쪽)와 아래(다리 쪽)에 나눠서, 얼굴을 가리지 않게
 // 문구 장면: 영상을 은은하게 어둡게 깔고, 표지와 같은 흰 명조 제목 + 작은 고딕 보조 문구
-const EndText = ({pre, title, mid, title2, note, en, top = 380}) => {
+const EndText = ({pre, title, mid, title2, note, en, top = 350}) => {
   const frame = useCurrentFrame();
   const o = interpolate(frame, [0, 10], [0, 1], clamp);
   const serif = {fontFamily: '"Nanum Myeongjo", serif', fontWeight: 800, fontSize: 84, lineHeight: 1.22, letterSpacing: '-0.03em', whiteSpace: 'pre-line'};
@@ -242,6 +242,7 @@ const EndText = ({pre, title, mid, title2, note, en, top = 380}) => {
     <AbsoluteFill style={{opacity: o}}>
       <AbsoluteFill style={{background: 'linear-gradient(to bottom, rgba(0,0,0,.62) 0, rgba(0,0,0,.5) 45%, rgba(0,0,0,.2) 75%, rgba(0,0,0,.35) 100%)'}} />
       <div style={{position: 'absolute', top, left: 60, right: 60, textAlign: 'center', color: BRAND.white, textShadow: sh}}>
+        <Img src={staticFile(BRAND.logoWhite)} style={{height: 30, width: 'auto', marginBottom: 28, filter: 'drop-shadow(0 2px 6px rgba(0,0,0,.5))'}} />
         {pre && <div style={{...small, marginBottom: 18}}>{pre}</div>}
         {title && <div style={serif}>{title}{title2 ? null : <Dot />}</div>}
         {mid && <div style={{display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 18, margin: '34px 0 18px'}}>
