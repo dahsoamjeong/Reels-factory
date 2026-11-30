@@ -231,28 +231,24 @@ const Scatter = ({texts, font, durationInFrames, st}) => {
 };
 
 // 마지막 장면 문구: 위(천장 쪽)와 아래(다리 쪽)에 나눠서, 얼굴을 가리지 않게
-// 문구 장면: 영상을 은은하게 어둡게 깔고, 표지와 같은 흰 명조 제목 + 작은 고딕 보조 문구
-const EndText = ({pre, title, mid, title2, note, en, top = 350}) => {
+// 문구 장면: 영상을 고르게 어둡게 깔고, 두꺼운 고딕으로 크게 (가독성 우선)
+const EndText = ({pre, title, mid, title2, note, en, top = 360}) => {
   const frame = useCurrentFrame();
-  const o = interpolate(frame, [0, 10], [0, 1], clamp);
-  const serif = {fontFamily: '"Nanum Myeongjo", serif', fontWeight: 800, fontSize: 84, lineHeight: 1.22, letterSpacing: '-0.03em', whiteSpace: 'pre-line'};
-  const small = {fontFamily: 'Pretendard', fontWeight: 600, fontSize: 38, letterSpacing: '-0.01em', opacity: 0.92};
-  const sh = '0 2px 6px rgba(0,0,0,.45), 0 6px 30px rgba(0,0,0,.45)';
+  const o = interpolate(frame, [0, 8], [0, 1], clamp);
+  const head = {fontFamily: 'Pretendard', fontWeight: 900, fontSize: 92, lineHeight: 1.18, letterSpacing: '-0.04em', whiteSpace: 'pre-line'};
+  const sub = {fontFamily: 'Pretendard', fontWeight: 800, fontSize: 46, lineHeight: 1.35, letterSpacing: '-0.02em', whiteSpace: 'pre-line'};
+  const sh = '0 2px 8px rgba(0,0,0,.5)';
   return (
     <AbsoluteFill style={{opacity: o}}>
-      <AbsoluteFill style={{background: 'linear-gradient(to bottom, rgba(0,0,0,.62) 0, rgba(0,0,0,.5) 45%, rgba(0,0,0,.2) 75%, rgba(0,0,0,.35) 100%)'}} />
-      <div style={{position: 'absolute', top, left: 60, right: 60, textAlign: 'center', color: BRAND.white, textShadow: sh}}>
-        <Img src={staticFile(BRAND.logoWhite)} style={{height: 30, width: 'auto', marginBottom: 28, filter: 'drop-shadow(0 2px 6px rgba(0,0,0,.5))'}} />
-        {pre && <div style={{...small, marginBottom: 18}}>{pre}</div>}
-        {title && <div style={serif}>{title}{title2 ? null : <Dot />}</div>}
-        {mid && <div style={{display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 18, margin: '34px 0 18px'}}>
-          <span style={{width: 60, height: 2, background: 'rgba(255,255,255,.6)'}} />
-          <span style={small}>{mid}</span>
-          <span style={{width: 60, height: 2, background: 'rgba(255,255,255,.6)'}} />
-        </div>}
-        {title2 && <div style={serif}>{title2}<Dot /></div>}
-        {note && <div style={{...small, marginTop: 30, whiteSpace: 'pre-line', lineHeight: 1.45}}>{note}</div>}
-        {en && <div style={{fontFamily: 'Pretendard', fontWeight: 500, fontSize: 32, marginTop: 14, opacity: 0.8, whiteSpace: 'pre-line'}}>{en}</div>}
+      <AbsoluteFill style={{background: 'rgba(0,0,0,.58)'}} />
+      <div style={{position: 'absolute', top, left: 56, right: 56, textAlign: 'center', color: BRAND.white, textShadow: sh}}>
+        {pre && <div style={{...sub, marginBottom: 22, color: '#f1e9df'}}>{pre}</div>}
+        {title && <div style={head}>{title}{title2 ? null : <Dot />}</div>}
+        {mid && <div style={{...sub, margin: '40px 0 22px'}}>{mid}</div>}
+        {title2 && <div style={head}>{title2}<Dot /></div>}
+        {note && <div style={{...sub, marginTop: 44}}>{note}</div>}
+        {en && <div style={{fontFamily: 'Pretendard', fontWeight: 700, fontSize: 40, lineHeight: 1.3, marginTop: 22, color: '#f1e9df', whiteSpace: 'pre-line'}}>{en}</div>}
+        <div><Img src={staticFile(BRAND.logoWhite)} style={{height: 32, width: 'auto', marginTop: 48}} /></div>
       </div>
     </AbsoluteFill>
   );
