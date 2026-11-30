@@ -243,7 +243,7 @@ const EndText = ({pre, title, mid, title2, note, en, top = 360}) => {
       <AbsoluteFill style={{background: 'rgba(0,0,0,.58)'}} />
       <div style={{position: 'absolute', top, left: 56, right: 56, textAlign: 'center', color: BRAND.white, textShadow: sh}}>
         {pre && <div style={{...sub, marginBottom: 22, color: '#f1e9df'}}>{pre}</div>}
-        {title && <div style={head}>{title}{title2 ? null : <Dot />}</div>}
+        {title && <div style={head}>{title}{title2 || /[?!]$/.test(title) ? null : <Dot />}</div>}
         {mid && <div style={{...sub, margin: '40px 0 22px'}}>{mid}</div>}
         {title2 && <div style={head}>{title2}<Dot /></div>}
         {note && <div style={{...sub, marginTop: 44}}>{note}</div>}

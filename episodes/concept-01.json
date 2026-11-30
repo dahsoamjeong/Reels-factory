@@ -3,13 +3,7 @@
   "style": "B",
   "durationSec": 33.67,
   "captionWidth": 900,
-  "titleBox": {
-    "en": "Should I Change My Brand Concept?",
-    "ko": "컨셉, 바꿔도 될까?",
-    "top": 430,
-    "hideAfter": 3.5,
-    "from": 6.2
-  },
+  "titleBox": null,
   "captions": [
     {
       "start": 6.35,
@@ -60,24 +54,22 @@
     {
       "start": 0.0,
       "end": 3.1,
-      "pre": "지금까지 소밍랩은",
-      "title": "바레 + 글쓰기",
-      "mid": "+ 여기에 더해",
-      "title2": "영어로 수업하는\n바레 강사",
-      "en": "Barre + Writing,\nnow also teaching in English"
+      "pre": "바레 + 글쓰기로 수업해 온 소밍랩",
+      "title": "외국인에게도\n웰니스를 전하고\n싶어졌어요",
+      "en": "I want to bring wellness\nto international visitors, too"
     },
     {
       "start": 3.15,
       "end": 6.4,
-      "title": "외국인 대상\n웰니스 프로그램,\n제가 기획할게요",
-      "note": "외국인 타겟으로\n함께 협업하고 싶어요",
-      "en": "I'll plan wellness programs\nfor internationals"
+      "title": "근데,\n컨셉을 바꿔도 될까?",
+      "en": "But should I change my concept?"
     },
     {
       "start": 27.2,
       "end": 29.4,
-      "title": "그래서 저도\n망설이지 않고\n시작해요",
-      "en": "So I'm not waiting anymore."
+      "title": "그래서 시작해요",
+      "note": "영어로 수업하는 바레 강사로",
+      "en": "As an English-speaking barre instructor"
     },
     {
       "start": 29.4,
@@ -86,5 +78,6 @@
       "note": "기획부터 진행까지 제가 할게요\n호텔 · 여행사 협업 DM 주세요",
       "en": "Wellness tourism programs\nfor visitors to Korea · DM me"
     }
-  ]
+  ],
+  "hideTag": true
 }
