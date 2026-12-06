@@ -75,6 +75,7 @@ export const WordsReel = ({
   squeeze = [0.86, 1.12], // 글자를 살짝 좁고 길쭉하게 (참고 영상 느낌)
   shadeTop = 0, shadeTopEnd = 900, // 위쪽만 어둡게 (밝은 배경에서 흰 글씨가 잘 보이게)
   introImage, introSec = 0,       // 맨 앞에 잠깐 보여줄 사진 (예: 지난 편 표지). 영상은 그 뒤에 시작
+  muted = false,                  // 원래 소리 빼기 (소리를 나중에 따로 입힐 때)
 }) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -90,7 +91,7 @@ export const WordsReel = ({
       <style>{fontCss}</style>
       {vf >= 0 && <AbsoluteFill style={{filter: blur ? `blur(${blur}px)` : undefined, transform: `scale(${blur ? 1.03 : 1})`}}>
         {vf < videoFrames
-          ? <Sequence from={introFrames}><OffthreadVideo src={src} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Sequence>
+          ? <Sequence from={introFrames}><OffthreadVideo muted={muted} src={src} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Sequence>
           : <Freeze frame={videoFrames - 1}><OffthreadVideo muted src={src} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Freeze>}
       </AbsoluteFill>}
       {vf < 0 && <Img src={staticFile(introImage)} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover',

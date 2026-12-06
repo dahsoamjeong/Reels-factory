@@ -1,0 +1,274 @@
+{
+ "video": "words-03.mp4",
+ "videoSec": 28.72,
+ "durationSec": 28.7,
+ "muted": true,
+ "blur": 0,
+ "dim": 0.22,
+ "shadeTop": 0.5,
+ "shadeTopEnd": 1150,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4.0,
+   "pieces": [
+    {
+     "text": "이번 여행에서",
+     "size": 92,
+     "y": 245,
+     "align": "center",
+     "delay": 0,
+     "weight": 700
+    },
+    {
+     "text": "가장 크게",
+     "size": 132,
+     "y": 348,
+     "align": "center",
+     "delay": 0.25,
+     "weight": 700
+    },
+    {
+     "text": "와닿은 말씀",
+     "size": 163,
+     "y": 496,
+     "align": "center",
+     "delay": 0.5
+    },
+    {
+     "text": "romans 12",
+     "font": "caps",
+     "size": 30,
+     "y": 694,
+     "align": "center",
+     "delay": 0.75
+    }
+   ]
+  },
+  {
+   "start": 4.0,
+   "end": 9.2,
+   "pieces": [
+    {
+     "text": "이 세대를 본받지 말고",
+     "size": 81,
+     "y": 245,
+     "align": "center",
+     "delay": 0,
+     "weight": 700
+    },
+    {
+     "text": "오직 마음을 새롭게 함으로",
+     "size": 70,
+     "y": 336,
+     "align": "center",
+     "delay": 0.25,
+     "weight": 700
+    },
+    {
+     "text": "변화",
+     "size": 308,
+     "y": 414,
+     "align": "center",
+     "delay": 0.5
+    },
+    {
+     "text": "를 받아",
+     "size": 121,
+     "y": 759,
+     "align": "center",
+     "delay": 0.75,
+     "weight": 700
+    },
+    {
+     "text": "be transformed by the renewing of your mind",
+     "font": "serif",
+     "italic": true,
+     "size": 44,
+     "y": 915,
+     "align": "center",
+     "delay": 1.0
+    },
+    {
+     "text": "romans 12:2",
+     "font": "caps",
+     "size": 30,
+     "y": 986,
+     "align": "center",
+     "delay": 1.25
+    }
+   ]
+  },
+  {
+   "start": 9.2,
+   "end": 14.2,
+   "pieces": [
+    {
+     "text": "모든 지체가",
+     "size": 110,
+     "y": 245,
+     "align": "center",
+     "delay": 0,
+     "weight": 700
+    },
+    {
+     "text": "같은 직분",
+     "size": 196,
+     "y": 368,
+     "align": "center",
+     "delay": 0.25
+    },
+    {
+     "text": "을 가진 것이 아니니",
+     "size": 89,
+     "y": 588,
+     "align": "center",
+     "delay": 0.5,
+     "weight": 700
+    },
+    {
+     "text": "all the body's parts do not have the same function",
+     "font": "serif",
+     "italic": true,
+     "size": 40,
+     "y": 707,
+     "align": "center",
+     "delay": 0.75
+    },
+    {
+     "text": "romans 12:4",
+     "font": "caps",
+     "size": 30,
+     "y": 773,
+     "align": "center",
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "start": 14.2,
+   "end": 19.2,
+   "pieces": [
+    {
+     "text": "우리에게 주신 은혜대로",
+     "size": 81,
+     "y": 245,
+     "align": "center",
+     "delay": 0,
+     "weight": 700
+    },
+    {
+     "text": "받은 은사",
+     "size": 196,
+     "y": 336,
+     "align": "center",
+     "delay": 0.25
+    },
+    {
+     "text": "가 각각 다르니",
+     "size": 121,
+     "y": 555,
+     "align": "center",
+     "delay": 0.5,
+     "weight": 700
+    },
+    {
+     "text": "we have gifts that differ",
+     "font": "serif",
+     "italic": true,
+     "size": 44,
+     "y": 711,
+     "align": "center",
+     "delay": 0.75
+    },
+    {
+     "text": "romans 12:6",
+     "font": "caps",
+     "size": 30,
+     "y": 782,
+     "align": "center",
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "start": 19.2,
+   "end": 24.2,
+   "pieces": [
+    {
+     "text": "긍휼을 베푸는 자는",
+     "size": 97,
+     "y": 245,
+     "align": "center",
+     "delay": 0,
+     "weight": 700
+    },
+    {
+     "text": "즐거움",
+     "size": 286,
+     "y": 354,
+     "align": "center",
+     "delay": 0.25
+    },
+    {
+     "text": "으로",
+     "size": 132,
+     "y": 674,
+     "align": "center",
+     "delay": 0.5,
+     "weight": 700
+    },
+    {
+     "text": "the one who shows mercy, with cheerfulness",
+     "font": "serif",
+     "italic": true,
+     "size": 44,
+     "y": 842,
+     "align": "center",
+     "delay": 0.75
+    },
+    {
+     "text": "romans 12:8",
+     "font": "caps",
+     "size": 30,
+     "y": 913,
+     "align": "center",
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "start": 24.2,
+   "end": 28.7,
+   "pieces": [
+    {
+     "text": "지으신 그대로",
+     "size": 105,
+     "y": 245,
+     "align": "center",
+     "delay": 0,
+     "weight": 700
+    },
+    {
+     "text": "오리지널리티",
+     "size": 163,
+     "y": 363,
+     "align": "center",
+     "delay": 0.25
+    },
+    {
+     "text": "originality",
+     "font": "caps",
+     "size": 30,
+     "y": 561,
+     "align": "center",
+     "delay": 0.5
+    },
+    {
+     "logo": true,
+     "delay": 1.0
+    }
+   ]
+  }
+ ]
+}
