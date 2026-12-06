@@ -1,0 +1,14 @@
+{
+ "image": "cover-words-03.jpg",
+ "imagePosition": "50% 50%",
+ "shadeTop": 0.35,
+ "shadeTopEnd": 560,
+ "shadeBottom": 0.2,
+ "brightness": 1.12,
+ "pieces": [
+  {"text": "지으신 그대로", "size": 76, "y": 236, "align": "center", "weight": 700},
+  {"text": "나답게", "size": 190, "y": 316, "align": "center"},
+  {"text": "romans 12", "font": "caps", "size": 30, "y": 1490, "align": "center"},
+  {"logo": true}
+ ]
+}
