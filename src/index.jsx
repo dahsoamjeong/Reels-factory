@@ -5,7 +5,7 @@ import {Cover} from './Cover';
 import {Narration} from './Narration';
 import {TalkCover} from './TalkCover';
 import {ListReel} from './ListReel';
-import {WordsReel} from './WordsReel';
+import {WordsReel, WordsCover} from './WordsReel';
 import sample from '../episodes/sample.json';
 
 const Root = () => (
@@ -27,6 +27,7 @@ const Root = () => (
     durationInFrames={150} defaultProps={{video: 'words-01.mp4', durationSec: 5, title: '제목', before: [], words: []}}
     calculateMetadata={({props}) => ({durationInFrames: Math.round(props.durationSec * 30)})}
   />
+  <Still id="WordsCover" component={WordsCover} width={1080} height={1920} defaultProps={{image: 'cover-words-01.jpg', pieces: []}} />
   <Still id="Cover" component={Cover} width={1080} height={1920}
     defaultProps={{image: 'cover-ep1.jpg', seriesTitle: 'Move to Find Yourself', episode: 1, episodeTitle: '기세와 에너지'}} />
   <Still id="TalkCover" component={TalkCover} width={1080} height={1920}
