@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Img, OffthreadVideo, Freeze, staticFile, useCurrentFrame, useVideoConfig, spring} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, Freeze, Sequence, staticFile, useCurrentFrame, useVideoConfig, spring, interpolate} from 'remotion';
 import {BRAND} from './Reel';
 
 // 단어 바뀜 릴스 (키네틱 타이포)
@@ -22,7 +22,7 @@ export const Piece = ({p, start, frame, fps, squeeze}) => {
     <div style={{position: 'absolute', top: p.y, ...(p.align === 'center' ? {left: 0, right: 0, display: 'flex', justifyContent: 'center'} : right ? {right: p.x} : {left: p.x}),
       transformOrigin: p.align === 'center' ? '50% 0' : right ? '100% 0' : '0 0',
       transform: p.image ? `scale(${0.85 + 0.15 * k})` : `scale(${squeeze[0] * (0.7 + 0.3 * k)}, ${squeeze[1] * (0.7 + 0.3 * k)})`, opacity: Math.min(1, k * 1.4) * (p.dim ? 0.55 : 1),
-      fontWeight: p.weight || 800, fontSize: p.size, lineHeight: 1, letterSpacing: '-0.02em', whiteSpace: 'nowrap',
+      color: p.color, fontWeight: p.weight || 800, fontSize: p.size, lineHeight: 1, letterSpacing: '-0.02em', whiteSpace: 'nowrap',
       textShadow: '0 2px 14px rgba(0,0,0,.28)'}}>
       {p.image ? <Img src={staticFile(p.image)} style={{width: p.width, display: 'block'}} /> : p.text}
       {p.strike && <div style={{position: 'absolute', left: '-3%', right: '-3%', top: '52%', height: Math.max(6, p.size * 0.07), background: BRAND.red}} />}
@@ -35,22 +35,29 @@ export const WordsReel = ({
   scenes = [],
   blur = 4, dim = 0.22, // 영상 전체에 얇게 까는 블러·어둡기
   squeeze = [0.86, 1.12], // 글자를 살짝 좁고 길쭉하게 (참고 영상 느낌)
+  shadeTop = 0, shadeTopEnd = 900, // 위쪽만 어둡게 (밝은 배경에서 흰 글씨가 잘 보이게)
+  introImage, introSec = 0,       // 맨 앞에 잠깐 보여줄 사진 (예: 지난 편 표지). 영상은 그 뒤에 시작
 }) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = frame / fps;
+  const introFrames = introImage ? Math.round(introSec * fps) : 0;
   const videoFrames = Math.round(videoSec * fps);
+  const vf = frame - introFrames;
   const scene = scenes.find((s) => t >= s.start && t < s.end);
   const src = staticFile(video);
   return (
     <AbsoluteFill style={{background: '#000', fontFamily: 'Pretendard, sans-serif', color: '#fff'}}>
       <style>{fontCss}</style>
-      <AbsoluteFill style={{filter: `blur(${blur}px)`, transform: 'scale(1.03)'}}>
-        {frame < videoFrames
-          ? <OffthreadVideo src={src} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      {vf >= 0 && <AbsoluteFill style={{filter: blur ? `blur(${blur}px)` : undefined, transform: `scale(${blur ? 1.03 : 1})`}}>
+        {vf < videoFrames
+          ? <Sequence from={introFrames}><OffthreadVideo src={src} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Sequence>
           : <Freeze frame={videoFrames - 1}><OffthreadVideo muted src={src} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Freeze>}
-      </AbsoluteFill>
+      </AbsoluteFill>}
+      {vf < 0 && <Img src={staticFile(introImage)} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover',
+        transform: `scale(${interpolate(frame, [0, introFrames], [1.0, 1.06])})`}} />}
       <AbsoluteFill style={{background: `rgba(0,0,0,${dim})`}} />
+      {shadeTop > 0 && <AbsoluteFill style={{background: `linear-gradient(to bottom, rgba(0,0,0,${shadeTop}) 0, rgba(0,0,0,${shadeTop * 0.7}) ${shadeTopEnd * 0.6}px, rgba(0,0,0,0) ${shadeTopEnd}px)`}} />}
       {scene && scene.pieces.map((p, i) => <Piece key={`${scene.start}-${i}`} p={p} start={scene.start} frame={frame} fps={fps} squeeze={squeeze} />)}
     </AbsoluteFill>
   );
