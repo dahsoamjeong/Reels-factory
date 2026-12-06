@@ -6,10 +6,37 @@
   "shadeBottom": 0.25,
   "brightness": 1.12,
   "pieces": [
-    {"text": "POV: 웰니스 사업가가", "x": 90, "y": 250, "size": 64},
-    {"text": "겨울 운동복 협찬", "x": 90, "y": 330, "size": 130},
-    {"text": "직접 제안했더니", "x": 150, "y": 480, "size": 130, "align": "right"},
-    {"text": "POV: A wellness founder pitched for winter activewear", "x": 90, "y": 640, "size": 38, "weight": 700},
-    {"image": "brand/logo-white-full.png", "width": 347, "y": 1580, "align": "center"}
+    {
+      "text": "POV: 웰니스 사업가가",
+      "x": 90,
+      "y": 236,
+      "size": 56
+    },
+    {
+      "text": "겨울 운동복 협찬",
+      "x": 90,
+      "y": 302,
+      "size": 120
+    },
+    {
+      "text": "직접 제안했더니",
+      "x": 150,
+      "y": 440,
+      "size": 120,
+      "align": "right"
+    },
+    {
+      "text": "POV: A wellness founder pitched for winter activewear",
+      "x": 90,
+      "y": 588,
+      "size": 36,
+      "weight": 700
+    },
+    {
+      "image": "brand/logo-white-full.png",
+      "width": 347,
+      "y": 1580,
+      "align": "center"
+    }
   ]
 }
