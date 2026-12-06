@@ -1,0 +1,15 @@
+{
+  "image": "cover-words-02.jpg",
+  "imagePosition": "50% 50%",
+  "shadeTop": 0.42,
+  "shadeTopEnd": 700,
+  "shadeBottom": 0.25,
+  "brightness": 1.12,
+  "pieces": [
+    {"text": "POV: 웰니스 사업가가", "x": 90, "y": 250, "size": 64},
+    {"text": "겨울 운동복 협찬", "x": 90, "y": 330, "size": 130},
+    {"text": "직접 제안했더니", "x": 150, "y": 480, "size": 130, "align": "right"},
+    {"text": "POV: A wellness founder pitched for winter activewear", "x": 90, "y": 640, "size": 38, "weight": 700},
+    {"image": "brand/logo-white-full.png", "width": 347, "y": 1580, "align": "center"}
+  ]
+}

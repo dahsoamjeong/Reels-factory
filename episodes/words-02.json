@@ -1,7 +1,7 @@
 {
- "video": "words-02.mp4",
- "videoSec": 69.38,
- "durationSec": 74.5,
+ "video": "words-02-cut.mp4",
+ "videoSec": 51.48,
+ "durationSec": 56.18,
  "blur": 0,
  "dim": 0.08,
  "shadeTop": 0.55,
@@ -81,8 +81,8 @@
    ]
   },
   {
-   "start": 25.5,
-   "end": 32.5,
+   "start": 18.3,
+   "end": 25.3,
    "pieces": [
     {
      "text": "Danp",
@@ -110,8 +110,8 @@
    ]
   },
   {
-   "start": 33.5,
-   "end": 39.0,
+   "start": 26.3,
+   "end": 30.55,
    "pieces": [
     {
      "text": "최애 컬러",
@@ -140,8 +140,8 @@
    ]
   },
   {
-   "start": 40.0,
-   "end": 45.0,
+   "start": 30.95,
+   "end": 32.9,
    "pieces": [
     {
      "text": "잘 어울리나요?",
@@ -162,8 +162,8 @@
    ]
   },
   {
-   "start": 45.5,
-   "end": 51.0,
+   "start": 33.05,
+   "end": 38.55,
    "pieces": [
     {
      "text": "움직임 끝에",
@@ -198,8 +198,8 @@
    ]
   },
   {
-   "start": 61.0,
-   "end": 66.0,
+   "start": 45.4,
+   "end": 48.1,
    "pieces": [
     {
      "text": "설레서",
@@ -227,8 +227,8 @@
    ]
   },
   {
-   "start": 66.5,
-   "end": 70.88,
+   "start": 48.6,
+   "end": 52.98,
    "pieces": [
     {
      "text": "잘하고",
@@ -256,46 +256,30 @@
    ]
   },
   {
-   "start": 70.88,
-   "end": 74.5,
+   "start": 52.98,
+   "end": 56.18,
    "pieces": [
     {
-     "text": "11월엔 등 파인 옷",
+     "text": "기다리지 말고",
      "x": 90,
-     "y": 260,
-     "size": 90,
-     "delay": 0,
-     "dim": true
-    },
-    {
-     "text": "12월엔 Danp 협찬",
-     "x": 150,
-     "y": 380,
-     "size": 110,
-     "delay": 0.4,
-     "align": "right"
-    },
-    {
-     "text": "직접 제안하길",
-     "x": 90,
-     "y": 560,
+     "y": 300,
      "size": 130,
-     "delay": 0.9
+     "delay": 0
     },
     {
-     "text": "잘했다",
+     "text": "먼저 제안하세요",
      "x": 150,
-     "y": 720,
-     "size": 200,
-     "delay": 1.2,
+     "y": 460,
+     "size": 130,
+     "delay": 0.5,
      "align": "right"
     },
     {
-     "text": "Pitching was the best move.",
+     "text": "Don't wait. Pitch first.",
      "x": 90,
-     "y": 960,
-     "size": 44,
-     "delay": 1.5,
+     "y": 650,
+     "size": 50,
+     "delay": 1.0,
      "weight": 700
     },
     {
