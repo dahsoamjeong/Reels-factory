@@ -13,10 +13,9 @@ const fontCss = `
 @font-face{font-family:Pretendard;font-weight:800 900;src:url(${staticFile('fonts/Pretendard-Black.woff2')})}
 `;
 
-// 소밍랩 로고: 항상 같은 자리에 고정. 맨 위 제목 여백(236px)과 같은 만큼 아래에서 띄움
-// (로고 높이 34px → 1920 - 236 - 34 = 1650). 쓸 때는 조각에 {"logo": true}만 넣으면 됨
-export const TOP_MARGIN = 236;
-export const LOGO = {image: 'brand/logo-white-full.png', width: 347, y: 1920 - TOP_MARGIN - 34, align: 'center'};
+// 소밍랩 로고: 항상 같은 자리에 고정 (사용자가 정한 위치: 가운데, 폭 347, 위쪽 y 1580).
+// 더 아래로 내리면 인스타그램 화면 글씨에 가려짐. 쓸 때는 조각에 {"logo": true}만 넣으면 됨
+export const LOGO = {image: 'brand/logo-white-full.png', width: 347, y: 1580, align: 'center'};
 
 export const Piece = ({p: p0, start, frame, fps, squeeze}) => {
   const p = p0.logo ? {...p0, ...LOGO} : p0;
