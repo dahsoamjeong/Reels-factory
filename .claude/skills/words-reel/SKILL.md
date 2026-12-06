@@ -1,13 +1,17 @@
 ---
 name: words-reel
-description: 소밍랩 "단어 바뀜" 키네틱 타이포 릴스 영상과 같은 스타일 썸네일을 만든다. 큰 글씨가 한 덩어리씩 위치·크기를 바꿔 튀어나오는 형식 (예: "pov: 소밍쌤 수업 끝나고 내 감정과 감각이 어떻게 변했냐면" → 단어마다 하나씩 → 전후 모아보기 → CTA + 로고). 사용자가 "단어 바뀜 릴스", "words 릴스", "이 스타일로", "키네틱 글씨", "글자 크게 하나씩", 또는 이 형식의 썸네일을 요청할 때 사용.
+description: 소밍랩 "고딕 키네틱" 릴스와 표지를 만든다. 굵은 흰 고딕 글씨가 왼쪽·오른쪽 지그재그로 튀어나오는 스타일. 두 가지 예시가 있다 — (A) 단어 바뀜 릴스 words-01 ("pov: 소밍쌤 수업 끝나고…", 단어 하나씩 → 전후 모아보기 → CTA), (B) 오늘 만든 Danp 협찬 브이로그 words-02 (말하는 영상 위에 한국어 크게 + 영어 작게, 지난 편 표지로 시작, 말 없는 구간 삭제, 소리 키우기). 사용자가 "단어 바뀜", "오늘 거", "Danp 릴스처럼", "고딕 스타일", "키네틱 글씨", "글자 크게 하나씩"을 말하면 사용. 세리프·매거진 느낌은 serif-reel 스킬.
 ---
 
-# 단어 바뀜 릴스 + 썸네일 (SOAMING LAB)
+# 고딕 키네틱 릴스 + 표지 (SOAMING LAB)
 
-완성 예시 (그대로 복사해 시작점으로 쓰기):
-- 영상: `episodes/words-01.json` → 컴포지션 `WordsReel` (`src/WordsReel.jsx`)
-- 썸네일: `covers/words-01.json` → 컴포지션 `WordsCover` (같은 파일)
+> 스타일이 두 개 저장돼 있어요. 사용자가 어느 쪽인지 말하지 않았으면 기획안에서 먼저 물어볼 것.
+> - **고딕 키네틱** (이 스킬): 굵은 흰 고딕, 지그재그. 예시 A·B
+> - **세리프 매거진** (`serif-reel` 스킬): 잡지 느낌 세리프, 가운데 겹쳐 쌓기
+
+완성 예시 (그대로 복사해 시작점으로 쓰기). 컴포지션은 `WordsReel` / `WordsCover` (`src/WordsReel.jsx`):
+- **A. 단어 바뀜** — 영상 `episodes/words-01.json`, 표지 `covers/words-01.json`
+- **B. 오늘 만든 Danp 협찬 브이로그 (말하는 영상)** — 영상 `episodes/words-02.json`, 표지 `covers/words-02.json`
 
 ## 꼭 지킬 규칙 (사용자가 강하게 요청한 것)
 
@@ -45,6 +49,18 @@ description: 소밍랩 "단어 바뀜" 키네틱 타이포 릴스 영상과 같�
 - **로고 위치는 항상 고정** (사용자 요청): 조각에 `{"logo": true}`만 넣으면 `LOGO` 상수 위치(가운데, 폭 347, y 1580)에 나옴. 사용자가 직접 정한 위치이고, 더 내리면 인스타 화면에 가려짐. 위치를 장면마다 따로 정하거나 바꾸지 말 것. 맨 위 첫 글씨는 y 236에서 시작.
 - 조각 옵션: `text, x, y, size, delay, align('right'|'center'), strike, dim, weight, image, width`.
 
+## 예시 B: 말하는 브이로그 + 한/영 자막 (words-02, 오늘 Danp 협찬 릴스)
+
+- **흐림 없음** `blur: 0`, `dim: 0.08`. 대신 위쪽만 어둡게 `shadeTop: 0.55, shadeTopEnd: 950` (밝은 천장 위 흰 글씨용).
+- 글씨는 모두 얼굴 위쪽(y 236~700). 한 장면 = 한국어 1~3덩어리 지그재그 + 그 아래 **영어 한 줄** (`weight: 700`, size 38~50).
+- **지난 편과 이어질 때**: `introImage: "cover-words-NN-prev.jpg", introSec: 1.5` → 지난 편 표지 위에 "지난 편 · Previously". 제목은 지난 편과 같은 POV 형식.
+- **말 없는 구간 삭제**: 걷는 장면 등 그림이 되는 부분은 살리고, 마이크 들고 말하다 끊긴 구간만 자르기. VAD(`/tmp` 스크래치의 vad2 방식: silero, min_silence 0.25)로 말 구간 찾기 → ffmpeg trim/concat (각 조각 앞뒤 0.03초 페이드) → `public/words-NN-cut.mp4`. 자막 시간도 잘린 만큼 옮기기.
+- **소리 키우기** (폰 녹음은 작음): `ffmpeg -i cut.mp4 -c:v copy -af "highpass=f=80,loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:a aac -b:a 192k public/words-NN-loud.mp4` → `video`에 사용.
+- **자막은 말보다 먼저 나오면 안 됨**: 말 구간 시작부터 0.3초씩 창을 늘려가며 인식해서, 단어가 처음 들리는 시각에 장면/조각 delay를 맞춘다 (word-timing.py만으로는 부정확).
+- 화면이 흔들리거나 폰을 떨어뜨린 순간엔 재치 있는 문구로 덮기 (예: 설렘 주체 못하고 / 폰 떨굼). **이모지는 쓰지 않음** (사용자 요청).
+- 마지막: 메시지 문구 + `{"logo": true}`. 원본이 끝나면 화면 멈춤(소리 없음 → 인스타에서 음악).
+- 표지: 제목은 위쪽 어두운 배경, 머리를 가리지 않게 첫 줄 y 236부터 (56 / 120 / 120 / 영어 36), 얼굴 밝게 `brightness 1.12`.
+
 ## 썸네일 디자인 (WordsCover) — 사용자가 마음에 들어한 버전
 
 - 사진을 꽉 채우고 `imagePosition`으로 얼굴 위치 조정 (예: "43% 50%").
@@ -62,22 +78,3 @@ mkdir -p /root/video-tools/sherpa && cd /root/video-tools/sherpa
 curl -LO https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-turbo.tar.bz2 && tar xjf sherpa-onnx-whisper-turbo.tar.bz2
 curl -LO https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx
 ```
-
-## 세리프 매거진 스타일 (사용자가 "넘 좋다"고 고른 참고 스타일, 다음 릴스부터 기본 후보)
-
-참고: 외국 인플루언서 릴스처럼 잡지 표지 느낌. 예시 장면은 `episodes/serif-demo.json`.
-기존 고딕 키네틱(위)과 둘 중 무엇으로 할지 기획안에서 사용자에게 먼저 물어볼 것.
-
-- 조각에 `font`를 지정:
-  - `"serif"`: 영어 Playfair Display + 한글 Noto Serif KR. 줄 간격이 좁아(0.86) 위아래가 살짝 겹침. `italic: true`(영어만 기울어짐), `weight: 700`으로 강조.
-  - `"caps"`: 글자 사이를 넓게 띄운 작은 고딕 대문자 받침 줄 (size 30~36). 예: `pitch first` → P I T C H  F I R S T.
-  - `"sub"`: 일반 대사 자막. 작은 세리프 한 줄 (size 44~48), 화면 위(y ~262) 가운데.
-- **강조 묶음 구성** (가운데 정렬 `align: "center"`, 3~4줄을 한 덩어리로):
-  1. 작은 줄 (serif 84~96) — 예: 기다리지 말고 / don't wait
-  2. **핵심 한 단어를 아주 크게** (serif 700, 260~300, 영어는 italic) — 예: 제안 / Pitch
-  3. 중간 줄 (serif 120~130) — 예: 하세요 / them.
-  4. 받침 caps 줄 (34) — 예: PITCH FIRST
-  - y는 앞줄 크기의 0.85배 정도만 내려서 겹치게. delay 0 → .2 → .45 → .7.
-- 강조 묶음은 얼굴을 피해 몸 위(가슴~허리) 또는 얼굴이 작게 나오는 장면에 둔다. 얼굴 클로즈업 장면은 `sub` 한 줄만.
-- 영상 블러는 0, dim 0.1 정도. 위쪽 그림자(shadeTop)는 sub 자막이 밝은 배경에 있을 때만.
-- 글씨체가 늦게 받아져서 다른 글씨체로 찍히지 않도록 템플릿이 그리기 전에 글씨체를 미리 받아둔다(`useFontsReady`). 새 글씨체를 쓰면 `FONTS`에 추가.
