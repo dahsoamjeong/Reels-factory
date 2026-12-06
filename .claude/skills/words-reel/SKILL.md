@@ -62,3 +62,22 @@ mkdir -p /root/video-tools/sherpa && cd /root/video-tools/sherpa
 curl -LO https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-turbo.tar.bz2 && tar xjf sherpa-onnx-whisper-turbo.tar.bz2
 curl -LO https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx
 ```
+
+## 세리프 매거진 스타일 (사용자가 "넘 좋다"고 고른 참고 스타일, 다음 릴스부터 기본 후보)
+
+참고: 외국 인플루언서 릴스처럼 잡지 표지 느낌. 예시 장면은 `episodes/serif-demo.json`.
+기존 고딕 키네틱(위)과 둘 중 무엇으로 할지 기획안에서 사용자에게 먼저 물어볼 것.
+
+- 조각에 `font`를 지정:
+  - `"serif"`: 영어 Playfair Display + 한글 Noto Serif KR. 줄 간격이 좁아(0.86) 위아래가 살짝 겹침. `italic: true`(영어만 기울어짐), `weight: 700`으로 강조.
+  - `"caps"`: 글자 사이를 넓게 띄운 작은 고딕 대문자 받침 줄 (size 30~36). 예: `pitch first` → P I T C H  F I R S T.
+  - `"sub"`: 일반 대사 자막. 작은 세리프 한 줄 (size 44~48), 화면 위(y ~262) 가운데.
+- **강조 묶음 구성** (가운데 정렬 `align: "center"`, 3~4줄을 한 덩어리로):
+  1. 작은 줄 (serif 84~96) — 예: 기다리지 말고 / don't wait
+  2. **핵심 한 단어를 아주 크게** (serif 700, 260~300, 영어는 italic) — 예: 제안 / Pitch
+  3. 중간 줄 (serif 120~130) — 예: 하세요 / them.
+  4. 받침 caps 줄 (34) — 예: PITCH FIRST
+  - y는 앞줄 크기의 0.85배 정도만 내려서 겹치게. delay 0 → .2 → .45 → .7.
+- 강조 묶음은 얼굴을 피해 몸 위(가슴~허리) 또는 얼굴이 작게 나오는 장면에 둔다. 얼굴 클로즈업 장면은 `sub` 한 줄만.
+- 영상 블러는 0, dim 0.1 정도. 위쪽 그림자(shadeTop)는 sub 자막이 밝은 배경에 있을 때만.
+- 글씨체가 늦게 받아져서 다른 글씨체로 찍히지 않도록 템플릿이 그리기 전에 글씨체를 미리 받아둔다(`useFontsReady`). 새 글씨체를 쓰면 `FONTS`에 추가.

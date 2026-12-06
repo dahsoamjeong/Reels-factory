@@ -1,0 +1,17 @@
+{
+ "video": "words-02-loud.mp4", "videoSec": 51.48, "durationSec": 14, "blur": 0, "dim": 0.12,
+ "scenes": [
+  {"start": 0, "end": 4, "pieces": [
+   {"text": "기다리지 말고", "font": "serif", "size": 84, "y": 700, "align": "center", "delay": 0},
+   {"text": "제안", "font": "serif", "weight": 700, "size": 300, "y": 770, "align": "center", "delay": 0.2},
+   {"text": "하세요", "font": "serif", "size": 130, "y": 1030, "align": "center", "delay": 0.45},
+   {"text": "pitch first", "font": "caps", "size": 34, "y": 1210, "align": "center", "delay": 0.7}]},
+  {"start": 4, "end": 8, "pieces": [
+   {"text": "don't wait", "font": "serif", "italic": true, "size": 96, "y": 700, "align": "center", "delay": 0},
+   {"text": "Pitch", "font": "serif", "italic": true, "weight": 700, "size": 290, "y": 760, "align": "center", "delay": 0.2},
+   {"text": "them.", "font": "serif", "size": 130, "y": 1010, "align": "center", "delay": 0.45},
+   {"text": "for sponsors", "font": "caps", "size": 34, "y": 1190, "align": "center", "delay": 0.7}]},
+  {"start": 8, "end": 14, "pieces": [
+   {"text": "지금 김포공항에 나와 있는데요", "font": "sub", "size": 46, "y": 262, "align": "center", "delay": 0}]}
+ ]
+}
