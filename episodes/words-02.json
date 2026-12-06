@@ -29,21 +29,21 @@
     {
      "text": "POV: 웰니스 사업가가",
      "x": 90,
-     "y": 250,
+     "y": 236,
      "size": 64,
      "delay": 0
     },
     {
      "text": "겨울 운동복 협찬",
      "x": 90,
-     "y": 330,
+     "y": 316,
      "size": 130,
      "delay": 0.2
     },
     {
      "text": "직접 제안했더니",
      "x": 150,
-     "y": 480,
+     "y": 466,
      "size": 130,
      "delay": 0.6,
      "align": "right"
@@ -51,7 +51,7 @@
     {
      "text": "A wellness Entrepreneur pitched for winter activewear",
      "x": 90,
-     "y": 650,
+     "y": 636,
      "size": 38,
      "delay": 1.0,
      "weight": 700
@@ -262,14 +262,14 @@
     {
      "text": "기다리지 말고",
      "x": 90,
-     "y": 300,
+     "y": 236,
      "size": 130,
      "delay": 0
     },
     {
      "text": "먼저 제안하세요",
      "x": 150,
-     "y": 460,
+     "y": 396,
      "size": 130,
      "delay": 0.5,
      "align": "right"
@@ -277,17 +277,14 @@
     {
      "text": "Don't wait. Pitch first.",
      "x": 90,
-     "y": 650,
+     "y": 586,
      "size": 50,
      "delay": 1.0,
      "weight": 700
     },
     {
-     "image": "brand/logo-white-full.png",
-     "width": 440,
-     "y": 1450,
-     "delay": 1.8,
-     "align": "center"
+     "logo": true,
+     "delay": 1.8
     }
    ]
   }

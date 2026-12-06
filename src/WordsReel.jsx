@@ -13,7 +13,13 @@ const fontCss = `
 @font-face{font-family:Pretendard;font-weight:800 900;src:url(${staticFile('fonts/Pretendard-Black.woff2')})}
 `;
 
-export const Piece = ({p, start, frame, fps, squeeze}) => {
+// 소밍랩 로고: 항상 같은 자리에 고정. 맨 위 제목 여백(236px)과 같은 만큼 아래에서 띄움
+// (로고 높이 34px → 1920 - 236 - 34 = 1650). 쓸 때는 조각에 {"logo": true}만 넣으면 됨
+export const TOP_MARGIN = 236;
+export const LOGO = {image: 'brand/logo-white-full.png', width: 347, y: 1920 - TOP_MARGIN - 34, align: 'center'};
+
+export const Piece = ({p: p0, start, frame, fps, squeeze}) => {
+  const p = p0.logo ? {...p0, ...LOGO} : p0;
   const at = Math.round((start + (p.delay || 0)) * fps);
   if (frame < at) return null;
   const k = spring({frame: frame - at, fps, config: {damping: 12, stiffness: 220, mass: 0.6}});
