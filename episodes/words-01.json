@@ -1,7 +1,7 @@
 {
   "video": "words-01.mp4",
   "videoSec": 24.2,
-  "durationSec": 26.7,
+  "durationSec": 27.5,
   "blur": 4,
   "dim": 0.22,
   "scenes": [
@@ -172,21 +172,21 @@
     },
     {
       "start": 24.2,
-      "end": 26.7,
+      "end": 25.5,
       "pieces": [
         {
           "text": "수업 전",
           "x": 90,
           "y": 300,
           "size": 60,
-          "delay": 0
+          "delay": 0.0
         },
         {
           "text": "걱정 긴장 스트레스",
           "x": 90,
           "y": 380,
           "size": 96,
-          "delay": 0,
+          "delay": 0.0,
           "strike": true,
           "dim": true
         },
@@ -195,21 +195,21 @@
           "x": 90,
           "y": 560,
           "size": 60,
-          "delay": 0.3
+          "delay": 0.18
         },
         {
           "text": "시원하다",
           "x": 90,
           "y": 650,
           "size": 120,
-          "delay": 0.4
+          "delay": 0.24
         },
         {
           "text": "신났다",
           "x": 150,
           "y": 745,
           "size": 120,
-          "delay": 0.5,
+          "delay": 0.3,
           "align": "right"
         },
         {
@@ -217,14 +217,14 @@
           "x": 90,
           "y": 840,
           "size": 120,
-          "delay": 0.6
+          "delay": 0.36
         },
         {
           "text": "해냈다",
           "x": 150,
           "y": 935,
           "size": 120,
-          "delay": 0.7,
+          "delay": 0.42,
           "align": "right"
         },
         {
@@ -232,14 +232,14 @@
           "x": 90,
           "y": 1030,
           "size": 120,
-          "delay": 0.8
+          "delay": 0.48
         },
         {
           "text": "재밌다",
           "x": 150,
           "y": 1125,
           "size": 120,
-          "delay": 0.9,
+          "delay": 0.54,
           "align": "right"
         },
         {
@@ -247,23 +247,51 @@
           "x": 90,
           "y": 1220,
           "size": 120,
-          "delay": 1.0
+          "delay": 0.6
         },
         {
           "text": "도전했다",
           "x": 150,
           "y": 1315,
           "size": 120,
-          "delay": 1.1,
+          "delay": 0.66,
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "start": 25.5,
+      "end": 27.5,
+      "pieces": [
+        {
+          "text": "에너지",
+          "x": 90,
+          "y": 560,
+          "size": 230,
+          "delay": 0
+        },
+        {
+          "text": "얻고 싶은 분?",
+          "x": 150,
+          "y": 840,
+          "size": 120,
+          "delay": 0.3,
           "align": "right"
         },
         {
-          "text": "당신의 한 단어는?",
+          "text": "소밍쌤 수업",
           "x": 90,
-          "y": 1470,
-          "size": 56,
-          "delay": 1.5,
-          "weight": 700
+          "y": 1040,
+          "size": 150,
+          "delay": 0.75
+        },
+        {
+          "text": "오세요",
+          "x": 150,
+          "y": 1250,
+          "size": 200,
+          "delay": 1.05,
+          "align": "right"
         }
       ]
     }
