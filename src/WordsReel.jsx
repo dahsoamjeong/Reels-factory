@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, OffthreadVideo, Freeze, staticFile, useCurrentFrame, useVideoConfig, spring} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, Freeze, staticFile, useCurrentFrame, useVideoConfig, spring} from 'remotion';
 import {BRAND} from './Reel';
 
 // 단어 바뀜 릴스 (키네틱 타이포)
@@ -7,6 +7,7 @@ import {BRAND} from './Reel';
 // scenes: [{start, end, pieces: [{text, x, y, size, delay, align, strike, dim}]}]
 //  - x: 왼쪽 기준 px. align: 'right'면 x는 오른쪽 여백(px)
 //  - delay: 장면 시작 후 그 조각이 나타나는 시각(초)
+//  - image: 글씨 대신 이미지(로고 등). width로 크기, align:'center'면 가운데
 const fontCss = `
 @font-face{font-family:Pretendard;font-weight:700;src:url(${staticFile('fonts/Pretendard-Bold.woff2')})}
 @font-face{font-family:Pretendard;font-weight:800 900;src:url(${staticFile('fonts/Pretendard-Black.woff2')})}
@@ -18,12 +19,12 @@ const Piece = ({p, start, frame, fps, squeeze}) => {
   const k = spring({frame: frame - at, fps, config: {damping: 12, stiffness: 220, mass: 0.6}});
   const right = p.align === 'right';
   return (
-    <div style={{position: 'absolute', top: p.y, ...(right ? {right: p.x} : {left: p.x}),
-      transformOrigin: right ? '100% 0' : '0 0',
-      transform: `scale(${squeeze[0] * (0.7 + 0.3 * k)}, ${squeeze[1] * (0.7 + 0.3 * k)})`, opacity: Math.min(1, k * 1.4) * (p.dim ? 0.55 : 1),
+    <div style={{position: 'absolute', top: p.y, ...(p.align === 'center' ? {left: 0, right: 0, display: 'flex', justifyContent: 'center'} : right ? {right: p.x} : {left: p.x}),
+      transformOrigin: p.align === 'center' ? '50% 0' : right ? '100% 0' : '0 0',
+      transform: p.image ? `scale(${0.85 + 0.15 * k})` : `scale(${squeeze[0] * (0.7 + 0.3 * k)}, ${squeeze[1] * (0.7 + 0.3 * k)})`, opacity: Math.min(1, k * 1.4) * (p.dim ? 0.55 : 1),
       fontWeight: p.weight || 800, fontSize: p.size, lineHeight: 1, letterSpacing: '-0.02em', whiteSpace: 'nowrap',
       textShadow: '0 2px 14px rgba(0,0,0,.28)'}}>
-      {p.text}
+      {p.image ? <Img src={staticFile(p.image)} style={{width: p.width, display: 'block'}} /> : p.text}
       {p.strike && <div style={{position: 'absolute', left: '-3%', right: '-3%', top: '52%', height: Math.max(6, p.size * 0.07), background: BRAND.red}} />}
     </div>
   );
