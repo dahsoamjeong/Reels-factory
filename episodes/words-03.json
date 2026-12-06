@@ -14,24 +14,24 @@
    "pieces": [
     {
      "text": "이번 여행에서",
-     "size": 92,
-     "y": 245,
+     "size": 74,
+     "y": 250,
      "align": "center",
      "delay": 0,
      "weight": 700
     },
     {
      "text": "가장 크게",
-     "size": 132,
-     "y": 348,
+     "size": 106,
+     "y": 333,
      "align": "center",
      "delay": 0.25,
      "weight": 700
     },
     {
      "text": "와닿은 말씀",
-     "size": 163,
-     "y": 496,
+     "size": 130,
+     "y": 452,
      "align": "center",
      "delay": 0.5
     },
@@ -39,7 +39,7 @@
      "text": "romans 12",
      "font": "caps",
      "size": 30,
-     "y": 694,
+     "y": 1440,
      "align": "center",
      "delay": 0.75
     }
@@ -51,31 +51,31 @@
    "pieces": [
     {
      "text": "이 세대를 본받지 말고",
-     "size": 81,
-     "y": 245,
+     "size": 65,
+     "y": 250,
      "align": "center",
      "delay": 0,
      "weight": 700
     },
     {
      "text": "오직 마음을 새롭게 함으로",
-     "size": 70,
-     "y": 336,
+     "size": 56,
+     "y": 323,
      "align": "center",
      "delay": 0.25,
      "weight": 700
     },
     {
      "text": "변화",
-     "size": 308,
-     "y": 414,
+     "size": 246,
+     "y": 386,
      "align": "center",
      "delay": 0.5
     },
     {
      "text": "를 받아",
-     "size": 121,
-     "y": 759,
+     "size": 97,
+     "y": 661,
      "align": "center",
      "delay": 0.75,
      "weight": 700
@@ -84,8 +84,8 @@
      "text": "be transformed by the renewing of your mind",
      "font": "serif",
      "italic": true,
-     "size": 44,
-     "y": 915,
+     "size": 46,
+     "y": 1440,
      "align": "center",
      "delay": 1.0
     },
@@ -93,7 +93,7 @@
      "text": "romans 12:2",
      "font": "caps",
      "size": 30,
-     "y": 986,
+     "y": 1503.2,
      "align": "center",
      "delay": 1.25
     }
@@ -105,23 +105,23 @@
    "pieces": [
     {
      "text": "모든 지체가",
-     "size": 110,
-     "y": 245,
+     "size": 88,
+     "y": 250,
      "align": "center",
      "delay": 0,
      "weight": 700
     },
     {
      "text": "같은 직분",
-     "size": 196,
-     "y": 368,
+     "size": 157,
+     "y": 349,
      "align": "center",
      "delay": 0.25
     },
     {
      "text": "을 가진 것이 아니니",
-     "size": 89,
-     "y": 588,
+     "size": 71,
+     "y": 524,
      "align": "center",
      "delay": 0.5,
      "weight": 700
@@ -130,8 +130,8 @@
      "text": "all the body's parts do not have the same function",
      "font": "serif",
      "italic": true,
-     "size": 40,
-     "y": 707,
+     "size": 46,
+     "y": 1440,
      "align": "center",
      "delay": 0.75
     },
@@ -139,7 +139,7 @@
      "text": "romans 12:4",
      "font": "caps",
      "size": 30,
-     "y": 773,
+     "y": 1498.0,
      "align": "center",
      "delay": 1.0
     }
@@ -151,23 +151,23 @@
    "pieces": [
     {
      "text": "우리에게 주신 은혜대로",
-     "size": 81,
-     "y": 245,
+     "size": 65,
+     "y": 250,
      "align": "center",
      "delay": 0,
      "weight": 700
     },
     {
      "text": "받은 은사",
-     "size": 196,
-     "y": 336,
+     "size": 157,
+     "y": 323,
      "align": "center",
      "delay": 0.25
     },
     {
      "text": "가 각각 다르니",
-     "size": 121,
-     "y": 555,
+     "size": 97,
+     "y": 499,
      "align": "center",
      "delay": 0.5,
      "weight": 700
@@ -176,8 +176,8 @@
      "text": "we have gifts that differ",
      "font": "serif",
      "italic": true,
-     "size": 44,
-     "y": 711,
+     "size": 46,
+     "y": 1440,
      "align": "center",
      "delay": 0.75
     },
@@ -185,7 +185,7 @@
      "text": "romans 12:6",
      "font": "caps",
      "size": 30,
-     "y": 782,
+     "y": 1503.2,
      "align": "center",
      "delay": 1.0
     }
@@ -197,23 +197,23 @@
    "pieces": [
     {
      "text": "긍휼을 베푸는 자는",
-     "size": 97,
-     "y": 245,
+     "size": 78,
+     "y": 250,
      "align": "center",
      "delay": 0,
      "weight": 700
     },
     {
      "text": "즐거움",
-     "size": 286,
-     "y": 354,
+     "size": 229,
+     "y": 337,
      "align": "center",
      "delay": 0.25
     },
     {
      "text": "으로",
-     "size": 132,
-     "y": 674,
+     "size": 106,
+     "y": 594,
      "align": "center",
      "delay": 0.5,
      "weight": 700
@@ -222,8 +222,8 @@
      "text": "the one who shows mercy, with cheerfulness",
      "font": "serif",
      "italic": true,
-     "size": 44,
-     "y": 842,
+     "size": 46,
+     "y": 1440,
      "align": "center",
      "delay": 0.75
     },
@@ -231,7 +231,7 @@
      "text": "romans 12:8",
      "font": "caps",
      "size": 30,
-     "y": 913,
+     "y": 1503.2,
      "align": "center",
      "delay": 1.0
     }
@@ -243,16 +243,16 @@
    "pieces": [
     {
      "text": "지으신 그대로",
-     "size": 105,
-     "y": 245,
+     "size": 84,
+     "y": 250,
      "align": "center",
      "delay": 0,
      "weight": 700
     },
     {
      "text": "오리지널리티",
-     "size": 163,
-     "y": 363,
+     "size": 130,
+     "y": 344,
      "align": "center",
      "delay": 0.25
     },
@@ -260,7 +260,7 @@
      "text": "originality",
      "font": "caps",
      "size": 30,
-     "y": 561,
+     "y": 1440,
      "align": "center",
      "delay": 0.5
     },
@@ -270,5 +270,6 @@
     }
    ]
   }
- ]
+ ],
+ "shadeBottom": 0.5
 }

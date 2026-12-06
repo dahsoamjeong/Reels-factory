@@ -76,6 +76,7 @@ export const WordsReel = ({
   shadeTop = 0, shadeTopEnd = 900, // 위쪽만 어둡게 (밝은 배경에서 흰 글씨가 잘 보이게)
   introImage, introSec = 0,       // 맨 앞에 잠깐 보여줄 사진 (예: 지난 편 표지). 영상은 그 뒤에 시작
   muted = false,                  // 원래 소리 빼기 (소리를 나중에 따로 입힐 때)
+  shadeBottom = 0,                // 아래쪽만 어둡게 (아래에 둔 영어 줄이 잘 보이게)
 }) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -97,6 +98,7 @@ export const WordsReel = ({
       {vf < 0 && <Img src={staticFile(introImage)} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover',
         transform: `scale(${interpolate(frame, [0, introFrames], [1.0, 1.06])})`}} />}
       <AbsoluteFill style={{background: `rgba(0,0,0,${dim})`}} />
+      {shadeBottom > 0 && <AbsoluteFill style={{background: `linear-gradient(to bottom, rgba(0,0,0,0) 1250px, rgba(0,0,0,${shadeBottom}) 1620px, rgba(0,0,0,${shadeBottom}) 1920px)`}} />}
       {shadeTop > 0 && <AbsoluteFill style={{background: `linear-gradient(to bottom, rgba(0,0,0,${shadeTop}) 0, rgba(0,0,0,${shadeTop * 0.7}) ${shadeTopEnd * 0.6}px, rgba(0,0,0,0) ${shadeTopEnd}px)`}} />}
       {scene && scene.pieces.map((p, i) => <Piece key={`${scene.start}-${i}`} p={p} start={scene.start} frame={frame} fps={fps} squeeze={squeeze} />)}
     </AbsoluteFill>
