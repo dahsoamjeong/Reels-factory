@@ -57,11 +57,11 @@ export const WordsReel = ({
 };
 
 // 표지(썸네일): 사진 위에 같은 글씨 스타일로 제목 조각을 배치
-export const WordsCover = ({image, imagePosition = '43% 50%', pieces = [], shadeTop = 0.45, shadeBottom = 0.4, squeeze = [0.86, 1.12]}) => (
+export const WordsCover = ({image, imagePosition = '43% 50%', pieces = [], shadeTop = 0.45, shadeBottom = 0.4, shadeTopEnd = 680, brightness = 1, squeeze = [0.86, 1.12]}) => (
   <AbsoluteFill style={{background: '#000', fontFamily: 'Pretendard, sans-serif', color: '#fff'}}>
     <style>{fontCss}</style>
-    <Img src={staticFile(image)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: imagePosition}} />
-    <AbsoluteFill style={{background: `linear-gradient(to bottom, rgba(0,0,0,${shadeTop}) 0, rgba(0,0,0,${shadeTop * 0.8}) 560px, rgba(0,0,0,0) 860px, rgba(0,0,0,0) 1200px, rgba(0,0,0,${shadeBottom}) 1560px)`}} />
+    <Img src={staticFile(image)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: imagePosition, filter: `brightness(${brightness})`}} />
+    <AbsoluteFill style={{background: `linear-gradient(to bottom, rgba(0,0,0,${shadeTop}) 0, rgba(0,0,0,${shadeTop * 0.75}) ${shadeTopEnd - 200}px, rgba(0,0,0,0) ${shadeTopEnd}px, rgba(0,0,0,0) 1200px, rgba(0,0,0,${shadeBottom}) 1560px)`}} />
     {pieces.map((p, i) => <Piece key={i} p={{...p, delay: 0}} start={0} frame={60} fps={30} squeeze={squeeze} />)}
   </AbsoluteFill>
 );

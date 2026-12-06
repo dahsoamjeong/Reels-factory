@@ -27,5 +27,8 @@
       "y": 1330,
       "size": 140
     }
-  ]
+  ],
+  "shadeTopEnd": 680,
+  "brightness": 1.12,
+  "shadeTop": 0.42
 }
