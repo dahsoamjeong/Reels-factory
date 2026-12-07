@@ -1,0 +1,52 @@
+{
+ "image": "cover-words-04.jpg",
+ "shadeTop": 0.35,
+ "shadeTopEnd": 560,
+ "shadeBottom": 0,
+ "brightness": 1,
+ "pieces": [
+  {
+   "text": "POV:",
+   "x": 90,
+   "y": 240,
+   "size": 56,
+   "weight": 600
+  },
+  {
+   "text": "리허설 할 때는",
+   "x": 90,
+   "y": 310,
+   "size": 80,
+   "weight": 600
+  },
+  {
+   "text": "이렇게나 차분한데",
+   "x": 90,
+   "y": 405,
+   "size": 80,
+   "weight": 600
+  },
+  {
+   "text": "무대만 서면",
+   "x": 90,
+   "y": 1000,
+   "size": 120
+  },
+  {
+   "text": "텐션",
+   "x": 90,
+   "y": 1130,
+   "size": 120
+  },
+  {
+   "text": "200%",
+   "x": 90,
+   "y": 1240,
+   "size": 200,
+   "color": "#E8402C"
+  },
+  {
+   "logo": true
+  }
+ ]
+}
