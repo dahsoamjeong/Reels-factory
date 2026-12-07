@@ -1,76 +1,88 @@
 {
  "video": "words-04.mp4",
- "videoSec": 18.78,
- "durationSec": 18.78,
+ "videoSec": 18.93,
+ "durationSec": 18.93,
  "blur": 0,
  "dim": 0.08,
  "shadeTop": 0.4,
  "shadeTopEnd": 850,
  "punches": [
   {
-   "t": 4.7,
+   "t": 2.4,
+   "scale": 0.18,
+   "flash": true
+  },
+  {
+   "t": 4.6,
+   "scale": 0.18,
+   "flash": true
+  },
+  {
+   "t": 6.1,
    "scale": 0.2,
    "flash": true
   },
   {
-   "t": 4.9,
+   "t": 7.15,
+   "scale": 0.24,
+   "shake": true,
+   "flash": true
+  },
+  {
+   "t": 10.0,
    "scale": 0.1
   },
   {
-   "t": 6.34,
+   "t": 7.63,
    "scale": 0.1
   },
   {
-   "t": 7.48,
+   "t": 9.03,
    "scale": 0.1
   },
   {
-   "t": 8.88,
+   "t": 10.03,
    "scale": 0.26,
    "shake": true,
    "flash": true
   },
   {
-   "t": 9.88,
+   "t": 10.69,
    "scale": 0.1
   },
   {
-   "t": 10.54,
+   "t": 11.31,
    "scale": 0.1
   },
   {
-   "t": 11.16,
+   "t": 12.49,
    "scale": 0.1
   },
   {
-   "t": 12.34,
+   "t": 13.81,
    "scale": 0.1
   },
   {
-   "t": 13.66,
+   "t": 14.73,
    "scale": 0.1
   },
   {
-   "t": 14.58,
-   "scale": 0.1
-  },
-  {
-   "t": 15.54,
+   "t": 15.69,
    "scale": 0.16,
    "shake": false
   },
   {
-   "t": 16.48,
+   "t": 16.63,
    "scale": 0.16,
    "shake": false
   },
   {
-   "t": 17.4,
+   "t": 17.55,
    "scale": 0.16,
    "shake": false
   },
   {
-   "t": 17.96,
+   "t": 18.11,
    "scale": 0.16,
    "shake": true
   }
@@ -78,7 +90,7 @@
  "scenes": [
   {
    "start": 0,
-   "end": 4.5,
+   "end": 2.4,
    "pieces": [
     {
      "text": "POV:",
@@ -95,13 +107,35 @@
      "size": 84,
      "delay": 0.35,
      "weight": 600
+    }
+   ]
+  },
+  {
+   "start": 3.2,
+   "end": 4.6,
+   "pieces": [
+    {
+     "text": "POV:",
+     "x": 90,
+     "y": 300,
+     "size": 56,
+     "delay": 0,
+     "weight": 600
+    },
+    {
+     "text": "리허설 할 때는",
+     "x": 90,
+     "y": 375,
+     "size": 84,
+     "delay": 0,
+     "weight": 600
     },
     {
      "text": "이렇게나 차분한데",
      "x": 150,
      "y": 480,
      "size": 84,
-     "delay": 1.1,
+     "delay": 0.15,
      "align": "right",
      "weight": 600
     },
@@ -110,14 +144,92 @@
      "x": 90,
      "y": 610,
      "size": 38,
-     "delay": 1.7,
+     "delay": 0.6,
      "weight": 500
     }
    ]
   },
   {
-   "start": 4.7,
-   "end": 7.5,
+   "start": 5.3,
+   "end": 6.1,
+   "pieces": [
+    {
+     "text": "POV:",
+     "x": 90,
+     "y": 300,
+     "size": 56,
+     "delay": 0,
+     "weight": 600
+    },
+    {
+     "text": "리허설 할 때는",
+     "x": 90,
+     "y": 375,
+     "size": 84,
+     "delay": 0,
+     "weight": 600
+    },
+    {
+     "text": "이렇게나 차분한데",
+     "x": 150,
+     "y": 480,
+     "size": 84,
+     "delay": 0,
+     "align": "right",
+     "weight": 600
+    },
+    {
+     "text": "So calm at rehearsal",
+     "x": 90,
+     "y": 610,
+     "size": 38,
+     "delay": 0,
+     "weight": 500
+    }
+   ]
+  },
+  {
+   "start": 6.6,
+   "end": 7.0,
+   "pieces": [
+    {
+     "text": "POV:",
+     "x": 90,
+     "y": 300,
+     "size": 56,
+     "delay": 0,
+     "weight": 600
+    },
+    {
+     "text": "리허설 할 때는",
+     "x": 90,
+     "y": 375,
+     "size": 84,
+     "delay": 0,
+     "weight": 600
+    },
+    {
+     "text": "이렇게나 차분한데",
+     "x": 150,
+     "y": 480,
+     "size": 84,
+     "delay": 0,
+     "align": "right",
+     "weight": 600
+    },
+    {
+     "text": "So calm at rehearsal",
+     "x": 90,
+     "y": 610,
+     "size": 38,
+     "delay": 0,
+     "weight": 500
+    }
+   ]
+  },
+  {
+   "start": 7.15,
+   "end": 10.0,
    "pieces": [
     {
      "text": "무대만 서면",
@@ -129,8 +241,8 @@
    ]
   },
   {
-   "start": 7.5,
-   "end": 16.8,
+   "start": 10.0,
+   "end": 17.3,
    "pieces": [
     {
      "text": "텐션",
@@ -144,7 +256,7 @@
      "x": 0,
      "y": 450,
      "size": 400,
-     "delay": 1.38,
+     "delay": 0.03,
      "align": "center",
      "color": "#E8402C"
     },
@@ -153,18 +265,18 @@
      "x": 90,
      "y": 930,
      "size": 46,
-     "delay": 2.08,
+     "delay": 0.73,
      "weight": 700
     }
    ]
   },
   {
-   "start": 16.8,
-   "end": 18.78,
+   "start": 17.3,
+   "end": 18.93,
    "pieces": [
     {
      "logo": true,
-     "delay": 0.2
+     "delay": 0.1
     }
    ]
   }
