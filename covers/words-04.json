@@ -1,14 +1,59 @@
 {
  "image": "cover-words-04.jpg",
- "shadeTop": 0.4, "shadeTopEnd": 640, "shadeBottom": 0, "brightness": 1,
+ "shadeTop": 0.4,
+ "shadeTopEnd": 780,
+ "shadeBottom": 0,
+ "brightness": 1,
  "pieces": [
-  {"text": "POV:", "x": 80, "y": 236, "size": 46, "weight": 600},
-  {"text": "리허설 할 때는", "x": 80, "y": 296, "size": 58, "weight": 600},
-  {"text": "이렇게나", "x": 80, "y": 366, "size": 58, "weight": 600},
-  {"text": "차분한데", "x": 80, "y": 436, "size": 58, "weight": 600},
-  {"text": "무대만 서면", "x": 600, "y": 236, "size": 76},
-  {"text": "텐션", "x": 600, "y": 326, "size": 76},
-  {"text": "200%", "x": 600, "y": 410, "size": 150, "color": "#E8402C"},
-  {"logo": true}
+  {
+   "text": "POV:",
+   "x": 80,
+   "y": 236,
+   "size": 46,
+   "weight": 600
+  },
+  {
+   "text": "리허설 할 때는",
+   "x": 80,
+   "y": 296,
+   "size": 58,
+   "weight": 600
+  },
+  {
+   "text": "이렇게나",
+   "x": 80,
+   "y": 366,
+   "size": 58,
+   "weight": 600
+  },
+  {
+   "text": "차분한데",
+   "x": 80,
+   "y": 436,
+   "size": 58,
+   "weight": 600
+  },
+  {
+   "text": "무대만 서면",
+   "x": 588,
+   "y": 236,
+   "size": 104
+  },
+  {
+   "text": "텐션",
+   "x": 588,
+   "y": 352,
+   "size": 124
+  },
+  {
+   "text": "200%",
+   "x": 588,
+   "y": 490,
+   "size": 168,
+   "color": "#E8402C"
+  },
+  {
+   "logo": true
+  }
  ]
 }
