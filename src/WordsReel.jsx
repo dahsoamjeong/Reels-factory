@@ -77,6 +77,7 @@ export const WordsReel = ({
   introImage, introSec = 0,       // 맨 앞에 잠깐 보여줄 사진 (예: 지난 편 표지). 영상은 그 뒤에 시작
   muted = false,                  // 원래 소리 빼기 (소리를 나중에 따로 입힐 때)
   shadeBottom = 0,                // 아래쪽만 어둡게 (아래에 둔 영어 줄이 잘 보이게)
+  punches = [],                   // 에너지 효과: [{t, scale, shake, flash}] t초에 화면 확대·흔들림·하얀 번쩍임
 }) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -86,11 +87,21 @@ export const WordsReel = ({
   const videoFrames = Math.round(videoSec * fps);
   const vf = frame - introFrames;
   const scene = scenes.find((s) => t >= s.start && t < s.end);
+  // 에너지 효과 계산
+  let zoom = 1, dx = 0, dy = 0, rot = 0, flash = 0;
+  for (const pu of punches) {
+    const dt = t - pu.t;
+    if (dt < 0 || dt > 0.6) continue;
+    const k = Math.exp(-dt * 9);
+    zoom += (pu.scale ?? 0.12) * k;
+    if (pu.shake) { const a = 28 * Math.exp(-dt * 7); dx += a * Math.sin(dt * 95); dy += a * 0.6 * Math.cos(dt * 120); rot += 1.6 * Math.exp(-dt * 7) * Math.sin(dt * 80); }
+    if (pu.flash) flash = Math.max(flash, Math.max(0, 1 - dt / 0.28) * 0.85);
+  }
   const src = staticFile(video);
   return (
     <AbsoluteFill style={{background: '#000', fontFamily: 'Pretendard, sans-serif', color: '#fff'}}>
       <style>{fontCss}</style>
-      {vf >= 0 && <AbsoluteFill style={{filter: blur ? `blur(${blur}px)` : undefined, transform: `scale(${blur ? 1.03 : 1})`}}>
+      {vf >= 0 && <AbsoluteFill style={{filter: blur ? `blur(${blur}px)` : undefined, transform: `translate(${dx}px, ${dy}px) rotate(${rot}deg) scale(${(blur ? 1.03 : 1) * zoom})`}}>
         {vf < videoFrames
           ? <Sequence from={introFrames}><OffthreadVideo muted={muted} src={src} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Sequence>
           : <Freeze frame={videoFrames - 1}><OffthreadVideo muted src={src} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Freeze>}
@@ -100,6 +111,7 @@ export const WordsReel = ({
       <AbsoluteFill style={{background: `rgba(0,0,0,${dim})`}} />
       {shadeBottom > 0 && <AbsoluteFill style={{background: `linear-gradient(to bottom, rgba(0,0,0,0) 1250px, rgba(0,0,0,${shadeBottom}) 1620px, rgba(0,0,0,${shadeBottom}) 1920px)`}} />}
       {shadeTop > 0 && <AbsoluteFill style={{background: `linear-gradient(to bottom, rgba(0,0,0,${shadeTop}) 0, rgba(0,0,0,${shadeTop * 0.7}) ${shadeTopEnd * 0.6}px, rgba(0,0,0,0) ${shadeTopEnd}px)`}} />}
+      {flash > 0 && <AbsoluteFill style={{background: `rgba(255,255,255,${flash})`}} />}
       {scene && scene.pieces.map((p, i) => <Piece key={`${scene.start}-${i}`} p={p} start={scene.start} frame={frame} fps={fps} squeeze={squeeze} />)}
     </AbsoluteFill>
   );

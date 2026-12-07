@@ -1,0 +1,169 @@
+{
+ "video": "words-04.mp4",
+ "videoSec": 20.68,
+ "durationSec": 20.68,
+ "blur": 0,
+ "dim": 0.08,
+ "shadeTop": 0.4,
+ "shadeTopEnd": 850,
+ "punches": [
+  {
+   "t": 6.0,
+   "scale": 0.18,
+   "flash": true
+  },
+  {
+   "t": 8.55,
+   "scale": 0.12
+  },
+  {
+   "t": 11.0,
+   "scale": 0.22,
+   "shake": true,
+   "flash": true
+  },
+  {
+   "t": 13.4,
+   "scale": 0.1
+  },
+  {
+   "t": 15.0,
+   "scale": 0.08
+  },
+  {
+   "t": 17.0,
+   "scale": 0.1,
+   "flash": true
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 6.0,
+   "pieces": [
+    {
+     "text": "POV:",
+     "x": 90,
+     "y": 300,
+     "size": 56,
+     "delay": 0,
+     "weight": 600
+    },
+    {
+     "text": "리허설 할 때는",
+     "x": 90,
+     "y": 375,
+     "size": 84,
+     "delay": 0.4,
+     "weight": 600
+    },
+    {
+     "text": "이렇게나 차분한데",
+     "x": 150,
+     "y": 480,
+     "size": 84,
+     "delay": 1.3,
+     "align": "right",
+     "weight": 600
+    },
+    {
+     "text": "So calm at rehearsal",
+     "x": 90,
+     "y": 610,
+     "size": 38,
+     "delay": 2.0,
+     "weight": 500
+    }
+   ]
+  },
+  {
+   "start": 6.0,
+   "end": 8.2,
+   "pieces": [
+    {
+     "text": "무대만 서면",
+     "x": 90,
+     "y": 280,
+     "size": 190,
+     "delay": 0
+    }
+   ]
+  },
+  {
+   "start": 8.2,
+   "end": 11.0,
+   "pieces": [
+    {
+     "text": "내가 흥분해서",
+     "x": 90,
+     "y": 260,
+     "size": 140,
+     "delay": 0
+    },
+    {
+     "text": "에너지를",
+     "x": 150,
+     "y": 420,
+     "size": 250,
+     "delay": 0.35,
+     "align": "right"
+    }
+   ]
+  },
+  {
+   "start": 11.0,
+   "end": 13.4,
+   "pieces": [
+    {
+     "text": "팍",
+     "x": 0,
+     "y": 200,
+     "size": 560,
+     "delay": 0,
+     "align": "center",
+     "color": "#E8402C"
+    }
+   ]
+  },
+  {
+   "start": 13.4,
+   "end": 17.0,
+   "pieces": [
+    {
+     "text": "내는 거 같아",
+     "x": 90,
+     "y": 280,
+     "size": 150,
+     "delay": 0
+    },
+    {
+     "text": "but on stage, I just explode",
+     "x": 90,
+     "y": 470,
+     "size": 46,
+     "delay": 0.4,
+     "weight": 700
+    },
+    {
+     "text": "with energy",
+     "x": 150,
+     "y": 530,
+     "size": 46,
+     "delay": 0.6,
+     "align": "right",
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "start": 17.0,
+   "end": 20.68,
+   "pieces": [
+    {
+     "logo": true,
+     "delay": 0.3
+    }
+   ]
+  }
+ ]
+}
