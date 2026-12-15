@@ -6,39 +6,45 @@
  "brightness": 1,
  "pieces": [
   {
-   "text": "AI한테 욕해달라 했더니",
-   "x": 0,
-   "y": 240,
-   "size": 86,
-   "align": "center"
+   "text": "AI한테",
+   "x": 90,
+   "y": 220,
+   "size": 110
+  },
+  {
+   "text": "욕해달라 했더니",
+   "x": 90,
+   "y": 353,
+   "size": 110,
+   "align": "right"
   },
   {
    "text": "최종판결",
    "x": 0,
-   "y": 379,
-   "size": 58,
+   "y": 490,
+   "size": 54,
    "align": "center",
    "color": "#E8392A"
   },
   {
    "text": "존나 에너지는 넘치는데 방향 잡느라",
    "x": 0,
-   "y": 465,
-   "size": 44,
+   "y": 568,
+   "size": 42,
    "align": "center"
   },
   {
    "text": "에너지를 다 쓰는, 낭만과 야망과 신앙심이",
    "x": 0,
-   "y": 536,
-   "size": 44,
+   "y": 633,
+   "size": 42,
    "align": "center"
   },
   {
    "text": "한 몸에 들어간 통제 불가능한 인간.",
    "x": 0,
-   "y": 612,
-   "size": 44,
+   "y": 703,
+   "size": 42,
    "align": "center"
   },
   {
