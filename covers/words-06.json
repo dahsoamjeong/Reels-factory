@@ -1,11 +1,48 @@
-{"image":"cover-words-06.jpg","shadeTop":0.75,"shadeTopEnd":740,"shadeBottom":0.8,"brightness":1,
-"pieces":[
-{"text":"AI한테","x":90,"y":240,"size":120},
-{"text":"욕해달라 했더니","x":90,"y":385,"size":120,"align":"right"},
-{"text":"최종판결","x":0,"y":1105,"size":64,"align":"center","color":"#F5C542"},
-{"text":"존나 에너지는 넘치는데","x":0,"y":1190,"size":50,"align":"center"},
-{"text":"방향 잡느라 에너지를 다 쓰는,","x":0,"y":1255,"size":50,"align":"center"},
-{"text":"낭만과 야망과 신앙심이","x":0,"y":1320,"size":50,"align":"center"},
-{"text":"한 몸에 들어간","x":0,"y":1385,"size":50,"align":"center"},
-{"text":"통제 불가능한 인간.","x":0,"y":1450,"size":50,"align":"center"},
-{"logo":true}]}
+{
+ "image": "cover-words-06.jpg",
+ "shadeTop": 0.8,
+ "shadeTopEnd": 760,
+ "shadeBottom": 0,
+ "brightness": 1,
+ "pieces": [
+  {
+   "text": "AI한테 욕해달라 했더니",
+   "x": 0,
+   "y": 240,
+   "size": 86,
+   "align": "center"
+  },
+  {
+   "text": "최종판결",
+   "x": 0,
+   "y": 379,
+   "size": 58,
+   "align": "center",
+   "color": "#E8392A"
+  },
+  {
+   "text": "존나 에너지는 넘치는데 방향 잡느라",
+   "x": 0,
+   "y": 465,
+   "size": 44,
+   "align": "center"
+  },
+  {
+   "text": "에너지를 다 쓰는, 낭만과 야망과 신앙심이",
+   "x": 0,
+   "y": 536,
+   "size": 44,
+   "align": "center"
+  },
+  {
+   "text": "한 몸에 들어간 통제 불가능한 인간.",
+   "x": 0,
+   "y": 612,
+   "size": 44,
+   "align": "center"
+  },
+  {
+   "logo": true
+  }
+ ]
+}
