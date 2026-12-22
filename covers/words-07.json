@@ -17,7 +17,8 @@
    "x": 0,
    "y": 372,
    "size": 170,
-   "align": "center"
+   "align": "center",
+   "color": "#E8392A"
   },
   {
    "logo": true
