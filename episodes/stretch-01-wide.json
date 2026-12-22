@@ -67,7 +67,7 @@
     {
      "text": "Hi everyone!",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -104,9 +104,17 @@
      "delay": -100
     },
     {
-     "text": "Today we are doing a quick 2-minute stretch you can do right in your chair.",
+     "text": "Today we are doing a quick 2-minute stretch",
      "x": 0,
-     "y": 930,
+     "y": 885,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    },
+    {
+     "text": "you can do right in your chair.",
+     "x": 0,
+     "y": 947,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -145,7 +153,7 @@
     {
      "text": "Let's get started!",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -167,7 +175,7 @@
     {
      "text": "Bring one arm across your chest,",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -189,7 +197,7 @@
     {
      "text": "and turn your head the other way.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -211,7 +219,7 @@
     {
      "text": "Feel that stretch through your shoulder.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -233,7 +241,7 @@
     {
      "text": "Reach that arm up,",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -255,7 +263,7 @@
     {
      "text": "bend the elbow,",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -277,7 +285,7 @@
     {
      "text": "and drop your hand behind your head.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -299,7 +307,7 @@
     {
      "text": "Use your other hand,",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -321,7 +329,7 @@
     {
      "text": "gently pull the elbow.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -343,7 +351,7 @@
     {
      "text": "And breathe.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -365,7 +373,7 @@
     {
      "text": "Switch sides.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -387,7 +395,7 @@
     {
      "text": "Other arm across your chest.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -407,9 +415,17 @@
    "end": 45.41,
    "pieces": [
     {
-     "text": "Turn your head away and relax your shoulders down.",
+     "text": "Turn your head away",
      "x": 0,
-     "y": 930,
+     "y": 885,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    },
+    {
+     "text": "and relax your shoulders down.",
+     "x": 0,
+     "y": 947,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -431,7 +447,7 @@
     {
      "text": "Arm up, and bend the elbow,",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -453,7 +469,7 @@
     {
      "text": "and gently pull it back.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -475,7 +491,7 @@
     {
      "text": "Now hold both elbows overhead,",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -497,7 +513,7 @@
     {
      "text": "and lean to one side.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -519,7 +535,7 @@
     {
      "text": "Breathe into your side body.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -541,7 +557,7 @@
     {
      "text": "Come back to center.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -563,7 +579,7 @@
     {
      "text": "Sweep your arms up",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -585,7 +601,7 @@
     {
      "text": "and around in big circles.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -607,7 +623,7 @@
     {
      "text": "Open them wide,",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -629,7 +645,7 @@
     {
      "text": "palms facing forward.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -651,7 +667,7 @@
     {
      "text": "Open up your chest.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -673,7 +689,7 @@
     {
      "text": "Reach one arm up,",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -693,9 +709,17 @@
    "end": 81.95,
    "pieces": [
     {
-     "text": "and then the other, like you're climbing a ladder.",
+     "text": "and then the other,",
      "x": 0,
-     "y": 930,
+     "y": 885,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    },
+    {
+     "text": "like you're climbing a ladder.",
+     "x": 0,
+     "y": 947,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -717,7 +741,7 @@
     {
      "text": "Reach higher.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -739,7 +763,7 @@
     {
      "text": "Stretch your arms out wide,",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -761,7 +785,7 @@
     {
      "text": "and let them float down.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -783,7 +807,7 @@
     {
      "text": "Roll your shoulders back.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -805,7 +829,7 @@
     {
      "text": "And one arm up and over, lean to the side.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -827,7 +851,7 @@
     {
      "text": "And the other side.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -849,7 +873,7 @@
     {
      "text": "Back to center.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -871,7 +895,7 @@
     {
      "text": "Take a deep breath in...",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -893,7 +917,7 @@
     {
      "text": "and out.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -915,7 +939,7 @@
     {
      "text": "Reach one arm straight out,",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -937,7 +961,7 @@
     {
      "text": "palm facing forward.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -959,7 +983,7 @@
     {
      "text": "Gently pull your fingers back.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -981,7 +1005,7 @@
     {
      "text": "This one's for all that typing.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -1003,7 +1027,7 @@
     {
      "text": "Switch hands.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -1025,7 +1049,7 @@
     {
      "text": "Arm long, fingers back.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -1047,7 +1071,7 @@
     {
      "text": "Give your hands a little shake.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -1069,7 +1093,7 @@
     {
      "text": "Now slowly look up and look to the side.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -1091,7 +1115,7 @@
     {
      "text": "Tilt your head back,",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -1113,7 +1137,7 @@
     {
      "text": "and open up the front of your neck.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -1135,7 +1159,7 @@
     {
      "text": "Come back to center.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -1157,7 +1181,7 @@
     {
      "text": "One more deep breath.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -1179,7 +1203,7 @@
     {
      "text": "And that's it. Great job, everyone.",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -1199,9 +1223,17 @@
    "end": 145.95,
    "pieces": [
     {
-     "text": "Save this for later and stretch with me again tomorrow.",
+     "text": "Save this for later",
      "x": 0,
-     "y": 930,
+     "y": 885,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    },
+    {
+     "text": "and stretch with me again tomorrow.",
+     "x": 0,
+     "y": 947,
      "size": 50,
      "align": "center",
      "font": "sub"
@@ -1223,7 +1255,7 @@
     {
      "text": "See ya!",
      "x": 0,
-     "y": 930,
+     "y": 945,
      "size": 50,
      "align": "center",
      "font": "sub"
