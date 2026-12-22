@@ -1,24 +1,23 @@
 {
  "image": "cover-words-07.jpg",
- "shadeTop": 0.6,
+ "shadeTop": 0.55,
  "shadeTopEnd": 700,
- "shadeBottom": 0.35,
+ "shadeBottom": 0,
  "brightness": 1,
  "pieces": [
   {
    "text": "나를 잘 아는 분이 본 나의 장점",
    "x": 0,
-   "y": 272,
-   "size": 58,
+   "y": 300,
+   "size": 56,
    "align": "center"
   },
   {
    "text": "연결",
    "x": 0,
-   "y": 1290,
-   "size": 230,
-   "align": "center",
-   "color": "#E8392A"
+   "y": 372,
+   "size": 170,
+   "align": "center"
   },
   {
    "logo": true
