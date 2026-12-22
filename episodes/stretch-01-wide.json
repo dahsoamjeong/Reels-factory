@@ -577,14 +577,6 @@
    "end": 66.17,
    "pieces": [
     {
-     "text": "Sweep your arms up",
-     "x": 0,
-     "y": 945,
-     "size": 50,
-     "align": "center",
-     "font": "sub"
-    },
-    {
      "image": "brand/logo-white-full.png",
      "width": 230,
      "x": 60,
@@ -598,14 +590,6 @@
    "start": 66.17,
    "end": 69.53,
    "pieces": [
-    {
-     "text": "and around in big circles.",
-     "x": 0,
-     "y": 945,
-     "size": 50,
-     "align": "center",
-     "font": "sub"
-    },
     {
      "image": "brand/logo-white-full.png",
      "width": 230,
@@ -804,14 +788,6 @@
    "start": 90.43,
    "end": 92.83,
    "pieces": [
-    {
-     "text": "Roll your shoulders back.",
-     "x": 0,
-     "y": 945,
-     "size": 50,
-     "align": "center",
-     "font": "sub"
-    },
     {
      "image": "brand/logo-white-full.png",
      "width": 230,
@@ -1047,14 +1023,6 @@
    "end": 122.37,
    "pieces": [
     {
-     "text": "Arm long, fingers back.",
-     "x": 0,
-     "y": 945,
-     "size": 50,
-     "align": "center",
-     "font": "sub"
-    },
-    {
      "image": "brand/logo-white-full.png",
      "width": 230,
      "x": 60,
@@ -1091,7 +1059,7 @@
    "end": 128.99,
    "pieces": [
     {
-     "text": "Now slowly look up and look to the side.",
+     "text": "Now slowly look up.",
      "x": 0,
      "y": 945,
      "size": 50,

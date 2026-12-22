@@ -858,14 +858,6 @@
      "delay": -100
     },
     {
-     "text": "Sweep your arms up",
-     "x": 0,
-     "y": 1365,
-     "size": 50,
-     "align": "center",
-     "font": "sub"
-    },
-    {
      "logo": true,
      "delay": -100
     }
@@ -893,14 +885,6 @@
      "font": "serif",
      "italic": true,
      "delay": -100
-    },
-    {
-     "text": "and around in big circles.",
-     "x": 0,
-     "y": 1365,
-     "size": 50,
-     "align": "center",
-     "font": "sub"
     },
     {
      "logo": true,
@@ -1234,14 +1218,6 @@
      "font": "serif",
      "italic": true,
      "delay": -100
-    },
-    {
-     "text": "Roll your shoulders back.",
-     "x": 0,
-     "y": 1365,
-     "size": 50,
-     "align": "center",
-     "font": "sub"
     },
     {
      "logo": true,
@@ -1651,14 +1627,6 @@
      "delay": -100
     },
     {
-     "text": "Arm long, fingers back.",
-     "x": 0,
-     "y": 1365,
-     "size": 50,
-     "align": "center",
-     "font": "sub"
-    },
-    {
      "logo": true,
      "delay": -100
     }
@@ -1725,17 +1693,9 @@
      "delay": -100
     },
     {
-     "text": "Now slowly look up",
+     "text": "Now slowly look up.",
      "x": 0,
      "y": 1365,
-     "size": 50,
-     "align": "center",
-     "font": "sub"
-    },
-    {
-     "text": "and look to the side.",
-     "x": 0,
-     "y": 1435,
      "size": 50,
      "align": "center",
      "font": "sub"
