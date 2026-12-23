@@ -1,6 +1,6 @@
 import subprocess, os
 U='/root/.claude/uploads/5cdc7a38-60f0-5845-b96a-b4a796ffc997'
-TOP=U+'/1ce33c3c-ScreenRecording_12-24-2026_00-28-29_1.mp4'; HER=U+'/ba95c53e-VID_20261224004257732.mp4'
+TOP=U+'/1ce33c3c-ScreenRecording_12-24-2026_00-28-29_1.mp4'; HER='/tmp/claude-0/s/365252558276/scratchpad/her_stab2.mp4'  # 어깨 흔들림 줄인 버전
 T0,T1=21.75,71.4
 # (위 영상 시각, 내 영상 시각): 다리가 올라가는 순간끼리 맞춤
 A=[(21.75,0.0),(23.55,1.6),(25.0,3.0),(26.45,4.2),(27.8,5.45),(29.2,7.0),(30.65,8.3),(32.0,9.95),
