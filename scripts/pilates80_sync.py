@@ -18,11 +18,11 @@ d=T1-T0
 fc=('color=black:s=1080x1920:r=30:d=%.3f[bg];'
     '[0:v]trim=%.3f:%.3f,setpts=PTS-STARTPTS,fps=30,scale=1080:-2[t];'
     '[1:v]setpts=PTS-STARTPTS,scale=1080:-2[h];'
-    '[3:v]scale=347:-1[lg];'
-    '[bg][t]overlay=0:200[a];[a][h]overlay=0:1015[b];[b][2:v]overlay=0:848[c];[c][lg]overlay=(W-w)/2:1665[v];'
+    
+    '[bg][t]overlay=0:200[a];[a][h]overlay=0:1015[b];[b][2:v]overlay=0:820[v];'
     '[0:a]atrim=%.3f:%.3f,asetpts=PTS-STARTPTS,afade=t=in:d=0.1,afade=t=out:st=%.3f:d=0.6,loudnorm=I=-14:TP=-1.5,aresample=48000[au]'
     ) % (d,T0,T1,T0,T1,d-0.6)
-subprocess.run(['ffmpeg','-v','error','-y','-i',TOP,'-i','p80/her.mp4','-i','title80.png','-i','/home/user/Reels-factory/public/brand/logo-white-full.png',
+subprocess.run(['ffmpeg','-v','error','-y','-i',TOP,'-i','p80/her.mp4','-i','title80.png',
   '-filter_complex',fc,'-map','[v]','-map','[au]','-t',f'{d:.3f}','-c:v','libx264','-crf','20','-preset','fast','-pix_fmt','yuv420p','-threads','3',
   '-c:a','aac','-b:a','192k','-movflags','+faststart','/home/user/Reels-factory/out/pilates-80s.mp4'],check=True)
 print('done')
