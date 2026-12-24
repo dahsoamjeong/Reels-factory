@@ -1,0 +1,240 @@
+{
+ "video": "words-04-cut-color.mp4",
+ "videoSec": 18.2,
+ "durationSec": 18.2,
+ "blur": 0,
+ "dim": 0.08,
+ "shadeTop": 0.4,
+ "shadeTopEnd": 850,
+ "punches": [
+  {
+   "t": 2.0,
+   "scale": 0.16,
+   "flash": true
+  },
+  {
+   "t": 4.28,
+   "scale": 0.18,
+   "flash": true
+  },
+  {
+   "t": 6.14,
+   "scale": 0.24,
+   "shake": true,
+   "flash": true
+  },
+  {
+   "t": 8.8,
+   "scale": 0.08
+  },
+  {
+   "t": 6.9,
+   "scale": 0.1
+  },
+  {
+   "t": 8.3,
+   "scale": 0.1
+  },
+  {
+   "t": 9.3,
+   "scale": 0.26,
+   "shake": true,
+   "flash": true
+  },
+  {
+   "t": 9.96,
+   "scale": 0.1
+  },
+  {
+   "t": 10.58,
+   "scale": 0.1
+  },
+  {
+   "t": 11.76,
+   "scale": 0.1
+  },
+  {
+   "t": 13.08,
+   "scale": 0.1
+  },
+  {
+   "t": 14.0,
+   "scale": 0.1
+  },
+  {
+   "t": 14.96,
+   "scale": 0.16,
+   "shake": false
+  },
+  {
+   "t": 15.9,
+   "scale": 0.16,
+   "shake": false
+  },
+  {
+   "t": 16.82,
+   "scale": 0.16,
+   "shake": false
+  },
+  {
+   "t": 17.38,
+   "scale": 0.16,
+   "shake": true
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.0,
+   "pieces": [
+    {
+     "text": "POV:",
+     "x": 90,
+     "y": 300,
+     "size": 56,
+     "delay": 0,
+     "weight": 600
+    },
+    {
+     "text": "리허설 할 때는",
+     "x": 90,
+     "y": 375,
+     "size": 84,
+     "delay": 0.35,
+     "weight": 600
+    }
+   ]
+  },
+  {
+   "start": 2.88,
+   "end": 4.28,
+   "pieces": [
+    {
+     "text": "POV:",
+     "x": 90,
+     "y": 300,
+     "size": 56,
+     "delay": 0,
+     "weight": 600
+    },
+    {
+     "text": "리허설 할 때는",
+     "x": 90,
+     "y": 375,
+     "size": 84,
+     "delay": 0,
+     "weight": 600
+    },
+    {
+     "text": "이렇게나 차분한데",
+     "x": 150,
+     "y": 480,
+     "size": 84,
+     "delay": 0.15,
+     "align": "right",
+     "weight": 600
+    },
+    {
+     "text": "So calm at rehearsal",
+     "x": 90,
+     "y": 610,
+     "size": 38,
+     "delay": 0.6,
+     "weight": 500
+    }
+   ]
+  },
+  {
+   "start": 5.24,
+   "end": 6.14,
+   "pieces": [
+    {
+     "text": "POV:",
+     "x": 90,
+     "y": 300,
+     "size": 56,
+     "delay": 0,
+     "weight": 600
+    },
+    {
+     "text": "리허설 할 때는",
+     "x": 90,
+     "y": 375,
+     "size": 84,
+     "delay": 0,
+     "weight": 600
+    },
+    {
+     "text": "이렇게나 차분한데",
+     "x": 150,
+     "y": 480,
+     "size": 84,
+     "delay": 0,
+     "align": "right",
+     "weight": 600
+    },
+    {
+     "text": "So calm at rehearsal",
+     "x": 90,
+     "y": 610,
+     "size": 38,
+     "delay": 0,
+     "weight": 500
+    }
+   ]
+  },
+  {
+   "start": 6.14,
+   "end": 8.8,
+   "pieces": [
+    {
+     "text": "무대만 서면",
+     "x": 90,
+     "y": 280,
+     "size": 190,
+     "delay": 0
+    }
+   ]
+  },
+  {
+   "start": 8.8,
+   "end": 16.6,
+   "pieces": [
+    {
+     "text": "텐션",
+     "x": 90,
+     "y": 260,
+     "size": 170,
+     "delay": 0
+    },
+    {
+     "text": "200%",
+     "x": 0,
+     "y": 450,
+     "size": 400,
+     "delay": 0.5,
+     "align": "center",
+     "color": "#E8402C"
+    },
+    {
+     "text": "On stage: 200% energy",
+     "x": 90,
+     "y": 930,
+     "size": 46,
+     "delay": 1.2,
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "start": 16.6,
+   "end": 18.2,
+   "pieces": [
+    {
+     "logo": true,
+     "delay": 0.1
+    }
+   ]
+  }
+ ]
+}

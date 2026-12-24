@@ -1,0 +1,14 @@
+node_modules/
+out/
+public/*.mp4
+public/*.mov
+*.wav
+public/cover-*.jpg
+public/intro/
+public/narration*.wav
+public/talk-*.mp4
+public/cover-talk-*.jpg
+public/list-*.mp4
+public/words-*.mp4
+public/cover-words-*.jpg
+public/thumb-*.jpg

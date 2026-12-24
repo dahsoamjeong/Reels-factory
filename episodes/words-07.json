@@ -1,0 +1,174 @@
+{
+ "video": "words-07.mp4",
+ "videoSec": 13.4,
+ "durationSec": 13.4,
+ "blur": 0,
+ "dim": 0.1,
+ "shadeTop": 0.6,
+ "shadeTopEnd": 760,
+ "shadeBottom": 0,
+ "muted": false,
+ "punches": [
+  {
+   "t": 2.4,
+   "scale": 0.06
+  },
+  {
+   "t": 3.7,
+   "scale": 0.06
+  },
+  {
+   "t": 6.3,
+   "scale": 0.06
+  },
+  {
+   "t": 8.4,
+   "scale": 0.12
+  },
+  {
+   "t": 10.9,
+   "scale": 0.08
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.4,
+   "pieces": [
+    {
+     "text": "pov:",
+     "x": 90,
+     "y": 225,
+     "size": 64
+    },
+    {
+     "text": "나를 잘 아는 분이",
+     "x": 90,
+     "y": 326,
+     "size": 90
+    },
+    {
+     "text": "본 나의 장점",
+     "x": 90,
+     "y": 447,
+     "size": 90,
+     "align": "right",
+     "delay": 0.3
+    }
+   ]
+  },
+  {
+   "start": 2.4,
+   "end": 3.7,
+   "pieces": [
+    {
+     "text": "이것과",
+     "x": 90,
+     "y": 230,
+     "size": 120
+    },
+    {
+     "text": "이것을",
+     "x": 90,
+     "y": 383,
+     "size": 120,
+     "align": "right",
+     "delay": 0.25
+    }
+   ]
+  },
+  {
+   "start": 3.7,
+   "end": 6.3,
+   "pieces": [
+    {
+     "text": "본능적으로",
+     "x": 90,
+     "y": 225,
+     "size": 90
+    },
+    {
+     "text": "연결해서",
+     "x": 90,
+     "y": 345,
+     "size": 120,
+     "align": "right",
+     "color": "#E8392A",
+     "delay": 0.35
+    },
+    {
+     "text": "뭘 해낼 줄 알아",
+     "x": 90,
+     "y": 498,
+     "size": 80,
+     "delay": 0.9
+    }
+   ]
+  },
+  {
+   "start": 6.3,
+   "end": 8.4,
+   "pieces": [
+    {
+     "text": "되게",
+     "x": 90,
+     "y": 230,
+     "size": 110
+    },
+    {
+     "text": "신기하더라구요",
+     "x": 90,
+     "y": 371,
+     "size": 110,
+     "align": "right",
+     "delay": 0.3
+    }
+   ]
+  },
+  {
+   "start": 8.4,
+   "end": 10.9,
+   "pieces": [
+    {
+     "text": "내 장점 키워드",
+     "x": 0,
+     "y": 225,
+     "size": 70,
+     "align": "center"
+    },
+    {
+     "text": "연결",
+     "x": 0,
+     "y": 318,
+     "size": 200,
+     "align": "center",
+     "color": "#E8392A",
+     "delay": 0.3
+    }
+   ]
+  },
+  {
+   "start": 10.9,
+   "end": 13.4,
+   "pieces": [
+    {
+     "text": "사업적으로",
+     "x": 90,
+     "y": 230,
+     "size": 100
+    },
+    {
+     "text": "제가 연결해 드립니다",
+     "x": 90,
+     "y": 361,
+     "size": 90,
+     "align": "right",
+     "delay": 0.3
+    },
+    {
+     "logo": true
+    }
+   ]
+  }
+ ]
+}

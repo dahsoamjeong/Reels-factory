@@ -1,0 +1,47 @@
+{
+ "image": "cover-words-06.jpg",
+ "shadeTop": 0.8,
+ "shadeTopEnd": 760,
+ "shadeBottom": 0,
+ "brightness": 1,
+ "pieces": [
+  {
+   "text": "AI한테",
+   "x": 90,
+   "y": 220,
+   "size": 110
+  },
+  {
+   "text": "욕해달라 했더니",
+   "x": 90,
+   "y": 353,
+   "size": 110,
+   "align": "right"
+  },
+  {
+   "text": "최종판결",
+   "x": 0,
+   "y": 505,
+   "size": 54,
+   "align": "center",
+   "color": "#E8392A"
+  },
+  {
+   "text": "존나 에너지는 넘치는데 방향 잡느라 에너지를 다 쓰는,",
+   "x": 0,
+   "y": 584,
+   "size": 44,
+   "align": "center"
+  },
+  {
+   "text": "낭만과 야망과 신앙심이 한 몸에 들어간 통제 불가능한 인간.",
+   "x": 0,
+   "y": 656,
+   "size": 44,
+   "align": "center"
+  },
+  {
+   "logo": true
+  }
+ ]
+}

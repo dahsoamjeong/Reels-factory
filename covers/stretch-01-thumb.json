@@ -1,0 +1,39 @@
+{
+ "image": "thumb-stretch-01.jpg",
+ "imagePosition": "50% 50%",
+ "shadeTop": 0.55,
+ "shadeTopEnd": 520,
+ "shadeBottom": 0,
+ "brightness": 1,
+ "pieces": [
+  {
+   "text": "2 MINUTES",
+   "x": 96,
+   "y": 80,
+   "size": 46,
+   "font": "caps"
+  },
+  {
+   "text": "Seated Stretch",
+   "x": 84,
+   "y": 150,
+   "size": 140,
+   "font": "serif",
+   "italic": true
+  },
+  {
+   "text": "right in your chair",
+   "x": 92,
+   "y": 300,
+   "size": 64,
+   "font": "sub"
+  },
+  {
+   "image": "brand/logo-white-full.png",
+   "width": 300,
+   "x": 70,
+   "y": 990,
+   "align": "right"
+  }
+ ]
+}

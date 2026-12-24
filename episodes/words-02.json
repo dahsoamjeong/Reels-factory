@@ -1,0 +1,350 @@
+{
+ "video": "words-02-loud.mp4",
+ "videoSec": 51.48,
+ "durationSec": 56.18,
+ "blur": 0,
+ "dim": 0.08,
+ "shadeTop": 0.55,
+ "shadeTopEnd": 950,
+ "introImage": "cover-words-02-prev.jpg",
+ "introSec": 1.5,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 1.5,
+   "pieces": [
+    {
+     "text": "지난 편 · Previously",
+     "x": 90,
+     "y": 720,
+     "size": 52,
+     "delay": 0
+    }
+   ]
+  },
+  {
+   "start": 1.5,
+   "end": 6.0,
+   "pieces": [
+    {
+     "text": "POV: 웰니스 사업가가",
+     "x": 90,
+     "y": 236,
+     "size": 64,
+     "delay": 0
+    },
+    {
+     "text": "겨울 운동복 협찬",
+     "x": 90,
+     "y": 316,
+     "size": 130,
+     "delay": 0.2
+    },
+    {
+     "text": "직접 제안했더니",
+     "x": 150,
+     "y": 466,
+     "size": 130,
+     "delay": 0.6,
+     "align": "right"
+    },
+    {
+     "text": "A wellness Entrepreneur pitched for winter activewear",
+     "x": 90,
+     "y": 636,
+     "size": 38,
+     "delay": 1.0,
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "start": 8.6,
+   "end": 12.8,
+   "pieces": [
+    {
+     "text": "김포 → 제주",
+     "x": 90,
+     "y": 300,
+     "size": 180,
+     "delay": 0
+    },
+    {
+     "text": "Gimpo → Jeju",
+     "x": 150,
+     "y": 520,
+     "size": 48,
+     "delay": 0.5,
+     "weight": 700,
+     "align": "right"
+    }
+   ]
+  },
+  {
+   "start": 18.9,
+   "end": 26.1,
+   "pieces": [
+    {
+     "text": "Danp",
+     "x": 90,
+     "y": 260,
+     "size": 200,
+     "delay": 0
+    },
+    {
+     "text": "운동복 협찬",
+     "x": 150,
+     "y": 480,
+     "size": 150,
+     "delay": 0.4,
+     "align": "right"
+    },
+    {
+     "text": "Sponsored by Danp",
+     "x": 90,
+     "y": 670,
+     "size": 44,
+     "delay": 0.8,
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "start": 27.4,
+   "end": 31.1,
+   "pieces": [
+    {
+     "text": "최애 컬러",
+     "x": 90,
+     "y": 280,
+     "size": 130,
+     "delay": 0
+    },
+    {
+     "text": "레드",
+     "x": 150,
+     "y": 420,
+     "size": 240,
+     "delay": 1.1,
+     "align": "right",
+     "color": "#E8402C"
+    },
+    {
+     "text": "My favorite color: Red",
+     "x": 90,
+     "y": 700,
+     "size": 44,
+     "delay": 1.5,
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "start": 31.9,
+   "end": 33.6,
+   "pieces": [
+    {
+     "text": "잘 어울리나요?",
+     "x": 90,
+     "y": 300,
+     "size": 150,
+     "delay": 0
+    },
+    {
+     "text": "Does it suit me?",
+     "x": 150,
+     "y": 490,
+     "size": 48,
+     "delay": 0.4,
+     "weight": 700,
+     "align": "right"
+    }
+   ]
+  },
+  {
+   "start": 33.8,
+   "end": 38.5,
+   "pieces": [
+    {
+     "text": "움직임 끝에",
+     "x": 90,
+     "y": 260,
+     "size": 130,
+     "delay": 0
+    },
+    {
+     "text": "만나는 나",
+     "x": 150,
+     "y": 400,
+     "size": 150,
+     "delay": 0.9,
+     "align": "right"
+    },
+    {
+     "text": "in 제주",
+     "x": 90,
+     "y": 570,
+     "size": 100,
+     "delay": 2.1
+    },
+    {
+     "text": "Meet yourself through movement, in Jeju",
+     "x": 90,
+     "y": 700,
+     "size": 40,
+     "delay": 2.5,
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "start": 39.7,
+   "end": 43.6,
+   "pieces": [
+    {
+     "text": "너무",
+     "x": 90,
+     "y": 280,
+     "size": 130,
+     "delay": 0
+    },
+    {
+     "text": "설렌다",
+     "x": 150,
+     "y": 420,
+     "size": 230,
+     "delay": 0.25,
+     "align": "right"
+    },
+    {
+     "text": "So excited",
+     "x": 90,
+     "y": 700,
+     "size": 48,
+     "delay": 0.6,
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "start": 43.7,
+   "end": 45.5,
+   "pieces": [
+    {
+     "text": "설렘 주체 못하고",
+     "x": 90,
+     "y": 300,
+     "size": 110,
+     "delay": 0
+    },
+    {
+     "text": "폰 떨굼",
+     "x": 150,
+     "y": 440,
+     "size": 150,
+     "delay": 0.2,
+     "align": "right"
+    },
+    {
+     "text": "Too excited, dropped my phone",
+     "x": 90,
+     "y": 640,
+     "size": 44,
+     "delay": 0.45,
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "start": 46.2,
+   "end": 48.7,
+   "pieces": [
+    {
+     "text": "설레서",
+     "x": 90,
+     "y": 280,
+     "size": 150,
+     "delay": 0
+    },
+    {
+     "text": "잠 설침",
+     "x": 150,
+     "y": 430,
+     "size": 220,
+     "delay": 0.3,
+     "align": "right"
+    },
+    {
+     "text": "Too excited to sleep",
+     "x": 90,
+     "y": 700,
+     "size": 44,
+     "delay": 0.6,
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "start": 49.6,
+   "end": 52.98,
+   "pieces": [
+    {
+     "text": "잘하고",
+     "x": 90,
+     "y": 280,
+     "size": 150,
+     "delay": 0
+    },
+    {
+     "text": "올게요",
+     "x": 150,
+     "y": 430,
+     "size": 220,
+     "delay": 0.75,
+     "align": "right"
+    },
+    {
+     "text": "See you in Jeju!",
+     "x": 90,
+     "y": 700,
+     "size": 48,
+     "delay": 1.1,
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "start": 52.98,
+   "end": 56.18,
+   "pieces": [
+    {
+     "text": "기다리지 말고",
+     "x": 90,
+     "y": 236,
+     "size": 130,
+     "delay": 0
+    },
+    {
+     "text": "먼저 제안하세요",
+     "x": 150,
+     "y": 396,
+     "size": 130,
+     "delay": 0.5,
+     "align": "right"
+    },
+    {
+     "text": "Don't wait. Pitch first.",
+     "x": 90,
+     "y": 586,
+     "size": 50,
+     "delay": 1.0,
+     "weight": 700
+    },
+    {
+     "logo": true,
+     "delay": 1.8
+    }
+   ]
+  }
+ ]
+}

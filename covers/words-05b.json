@@ -1,0 +1,25 @@
+{
+ "image": "cover-words-05b.jpg",
+ "shadeTop": 0.8,
+ "shadeTopEnd": 760,
+ "shadeBottom": 0,
+ "brightness": 1,
+ "pieces": [
+  {
+   "text": "송일초 교원역량연수",
+   "x": 90,
+   "y": 260,
+   "size": 104
+  },
+  {
+   "text": "12월 15일 '교실바레'",
+   "x": 150,
+   "y": 400,
+   "size": 104,
+   "align": "right"
+  },
+  {
+   "logo": true
+  }
+ ]
+}
