@@ -1,0 +1,22 @@
+{
+ "image": "cover-words-jn15.jpg",
+ "pieces": [
+  {
+   "text": "JOHN 15:16",
+   "x": 0,
+   "y": 430,
+   "size": 34,
+   "align": "center",
+   "font": "caps"
+  },
+  {
+   "text": "I chose you.",
+   "x": 0,
+   "y": 485,
+   "size": 150,
+   "align": "center",
+   "font": "serif",
+   "italic": true
+  }
+ ]
+}
