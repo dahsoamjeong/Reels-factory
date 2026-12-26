@@ -17,6 +17,9 @@
    "align": "center",
    "font": "serif",
    "italic": true
+  },
+  {
+   "logo": true
   }
  ]
 }
