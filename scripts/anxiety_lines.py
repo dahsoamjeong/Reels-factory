@@ -1,6 +1,6 @@
 from PIL import Image, ImageDraw, ImageFont
 import json,sys
-F='BlackHan.ttf'; MINT='#7DF2C2'; SQ=0.72   # 가로로 좁히기
+F='DoHyeon.ttf'; MINT='#7DF2C2'; SQ=0.74   # 가로로 좁히기
 lg=Image.open('/home/user/Reels-factory/public/brand/logo-white-full.png').convert('RGBA'); lg=lg.resize((347,round(lg.height*347/lg.width)))
 def tall(t,size,fill,sw):
     f=ImageFont.truetype(F,size); d0=ImageDraw.Draw(Image.new('RGBA',(1,1))); b=d0.textbbox((0,0),t,font=f,stroke_width=sw)
