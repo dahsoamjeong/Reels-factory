@@ -1,0 +1,262 @@
+{
+ "video": "words-anx.mp4",
+ "videoSec": 30,
+ "durationSec": 28.33,
+ "blur": 0,
+ "dim": 0.08,
+ "shadeTop": 0.45,
+ "shadeTopEnd": 760,
+ "muted": true,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 3.2,
+   "pieces": [
+    {
+     "text": "불안은",
+     "x": 90,
+     "y": 236,
+     "size": 150,
+     "delay": 0
+    },
+    {
+     "text": "없으세요?",
+     "x": 150,
+     "y": 400,
+     "size": 150,
+     "align": "right",
+     "delay": 0.25
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 3.2,
+   "end": 5.88,
+   "pieces": [
+    {
+     "text": "\"다솜님,",
+     "x": 90,
+     "y": 250,
+     "size": 88,
+     "delay": 0.0
+    },
+    {
+     "text": "불안은 없으세요?\"",
+     "x": 150,
+     "y": 362,
+     "size": 88,
+     "delay": 0.12,
+     "align": "right"
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 5.88,
+   "end": 8.3,
+   "pieces": [
+    {
+     "text": "\"사명감으로",
+     "x": 90,
+     "y": 250,
+     "size": 88,
+     "delay": 0.0
+    },
+    {
+     "text": "시작한 일이라",
+     "x": 150,
+     "y": 362,
+     "size": 88,
+     "delay": 0.12,
+     "align": "right"
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 8.3,
+   "end": 11.63,
+   "pieces": [
+    {
+     "text": "확신이 있어서",
+     "x": 90,
+     "y": 250,
+     "size": 88,
+     "delay": 0.0
+    },
+    {
+     "text": "지금은 불안이 없습니다.\"",
+     "x": 150,
+     "y": 362,
+     "size": 82,
+     "delay": 0.12,
+     "align": "right"
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 11.63,
+   "end": 13.79,
+   "pieces": [
+    {
+     "text": "물론",
+     "x": 90,
+     "y": 250,
+     "size": 88,
+     "delay": 0.0
+    },
+    {
+     "text": "흔들릴 때도 있다",
+     "x": 150,
+     "y": 362,
+     "size": 88,
+     "delay": 0.12,
+     "align": "right"
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 13.79,
+   "end": 16.73,
+   "pieces": [
+    {
+     "text": "현실적인 어려움이",
+     "x": 90,
+     "y": 250,
+     "size": 88,
+     "delay": 0.0
+    },
+    {
+     "text": "없는 것도 아니다",
+     "x": 150,
+     "y": 362,
+     "size": 88,
+     "delay": 0.12,
+     "align": "right"
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 16.73,
+   "end": 20.97,
+   "pieces": [
+    {
+     "text": "그래도 감당할 만한 어려움은",
+     "x": 90,
+     "y": 250,
+     "size": 76,
+     "delay": 0.0
+    },
+    {
+     "text": "미래의 강의 소스가 되고",
+     "x": 150,
+     "y": 349,
+     "size": 88,
+     "delay": 0.12,
+     "align": "right"
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 20.97,
+   "end": 24.04,
+   "pieces": [
+    {
+     "text": "헤쳐나간 경험은",
+     "x": 90,
+     "y": 250,
+     "size": 88,
+     "delay": 0.0
+    },
+    {
+     "text": "결국 나를 성장시킨다",
+     "x": 150,
+     "y": 362,
+     "size": 88,
+     "delay": 0.12,
+     "align": "right"
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 24.04,
+   "end": 26.04,
+   "pieces": [
+    {
+     "text": "하나님이",
+     "x": 90,
+     "y": 250,
+     "size": 88,
+     "delay": 0.0
+    },
+    {
+     "text": "이뤄가신다",
+     "x": 150,
+     "y": 362,
+     "size": 88,
+     "delay": 0.12,
+     "align": "right"
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 26.04,
+   "end": 28.33,
+   "pieces": [
+    {
+     "text": "기세와 에너지로",
+     "x": 90,
+     "y": 250,
+     "size": 88,
+     "delay": 0.0
+    },
+    {
+     "text": "나아간다",
+     "x": 150,
+     "y": 362,
+     "size": 88,
+     "delay": 0.12,
+     "align": "right"
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  }
+ ]
+}

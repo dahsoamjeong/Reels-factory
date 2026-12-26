@@ -1,0 +1,25 @@
+{
+ "image": "cover-words-anx.jpg",
+ "imagePosition": "50% 50%",
+ "brightness": 1.08,
+ "shadeTop": 0.4,
+ "shadeTopEnd": 620,
+ "pieces": [
+  {
+   "text": "불안은",
+   "x": 90,
+   "y": 290,
+   "size": 150
+  },
+  {
+   "text": "없으세요?",
+   "x": 150,
+   "y": 1290,
+   "size": 160,
+   "align": "right"
+  },
+  {
+   "logo": true
+  }
+ ]
+}
