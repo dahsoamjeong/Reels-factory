@@ -1,0 +1,24 @@
+{
+ "image": "cover-words-row.jpg",
+ "pieces": [
+  {
+   "text": "POV: you were",
+   "x": 0,
+   "y": 360,
+   "size": 84,
+   "align": "center",
+   "weight": 700
+  },
+  {
+   "text": "on the rowing team",
+   "x": 0,
+   "y": 470,
+   "size": 84,
+   "align": "center",
+   "weight": 700
+  },
+  {
+   "logo": true
+  }
+ ]
+}
