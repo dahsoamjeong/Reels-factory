@@ -1,0 +1,197 @@
+{
+ "video": "words-row.mp4",
+ "videoSec": 16.5,
+ "durationSec": 16.5,
+ "blur": 0,
+ "dim": 0,
+ "shadeTop": 0,
+ "shadeBottom": 0,
+ "muted": true,
+ "squeeze": [
+  1,
+  1
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 2.6,
+   "pieces": [
+    {
+     "text": "POV: you were",
+     "x": 0,
+     "y": 330,
+     "size": 78,
+     "align": "center",
+     "font": "serif",
+     "italic": true
+    },
+    {
+     "text": "on the rowing team",
+     "x": 0,
+     "y": 420,
+     "size": 78,
+     "align": "center",
+     "font": "serif",
+     "italic": true
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 2.6,
+   "end": 4.6,
+   "pieces": [
+    {
+     "text": "Rowers face backward.",
+     "x": 0,
+     "y": 380,
+     "size": 78,
+     "align": "center",
+     "font": "serif",
+     "italic": true
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 4.6,
+   "end": 6.8,
+   "pieces": [
+    {
+     "text": "We can't see",
+     "x": 0,
+     "y": 330,
+     "size": 78,
+     "align": "center",
+     "font": "serif",
+     "italic": true
+    },
+    {
+     "text": "the finish line.",
+     "x": 0,
+     "y": 420,
+     "size": 78,
+     "align": "center",
+     "font": "serif",
+     "italic": true
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 6.8,
+   "end": 9.0,
+   "pieces": [
+    {
+     "text": "So we trust",
+     "x": 0,
+     "y": 330,
+     "size": 78,
+     "align": "center",
+     "font": "serif",
+     "italic": true
+    },
+    {
+     "text": "the One who can.",
+     "x": 0,
+     "y": 420,
+     "size": 78,
+     "align": "center",
+     "font": "serif",
+     "italic": true
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 9.0,
+   "end": 11.6,
+   "pieces": [
+    {
+     "text": "Wellness isn't just a workout.",
+     "x": 0,
+     "y": 330,
+     "size": 70,
+     "align": "center",
+     "font": "serif",
+     "italic": true
+    },
+    {
+     "text": "It's a lifestyle.",
+     "x": 0,
+     "y": 420,
+     "size": 70,
+     "align": "center",
+     "font": "serif",
+     "italic": true
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 11.6,
+   "end": 16.5,
+   "pieces": [
+    {
+     "text": "PROVERBS 3:5-6, NASB",
+     "x": 0,
+     "y": 250,
+     "size": 30,
+     "align": "center",
+     "font": "caps"
+    },
+    {
+     "text": "Trust in the LORD with all your heart",
+     "x": 0,
+     "y": 330,
+     "size": 46,
+     "align": "center",
+     "font": "sub"
+    },
+    {
+     "text": "and do not lean on your own understanding.",
+     "x": 0,
+     "y": 392,
+     "size": 46,
+     "align": "center",
+     "font": "sub"
+    },
+    {
+     "text": "In all your ways acknowledge Him,",
+     "x": 0,
+     "y": 454,
+     "size": 46,
+     "align": "center",
+     "font": "sub"
+    },
+    {
+     "text": "and He will make your paths straight.",
+     "x": 0,
+     "y": 516,
+     "size": 46,
+     "align": "center",
+     "font": "sub"
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  }
+ ]
+}
