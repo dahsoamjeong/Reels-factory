@@ -1,0 +1,333 @@
+{
+ "video": "words-glute.mp4",
+ "videoSec": 36.3,
+ "durationSec": 36.3,
+ "blur": 0,
+ "dim": 0,
+ "shadeTop": 0.45,
+ "shadeTopEnd": 640,
+ "shadeBottom": 0,
+ "muted": false,
+ "squeeze": [
+  1,
+  1
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "end": 1.55,
+   "pieces": [
+    {
+     "text": "Glute Warm up",
+     "x": 0,
+     "y": 250,
+     "size": 118,
+     "align": "center",
+     "font": "serif",
+     "italic": true,
+     "delay": -100
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 1.55,
+   "end": 6.95,
+   "pieces": [
+    {
+     "text": "Glute Warm up",
+     "x": 0,
+     "y": 250,
+     "size": 118,
+     "align": "center",
+     "font": "serif",
+     "italic": true,
+     "delay": -100
+    },
+    {
+     "logo": true,
+     "delay": -100
+    },
+    {
+     "text": "Today, we're starting with a glute warm-up.",
+     "x": 0,
+     "y": 440,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    }
+   ]
+  },
+  {
+   "start": 6.95,
+   "end": 10.3,
+   "pieces": [
+    {
+     "text": "Glute Warm up",
+     "x": 0,
+     "y": 250,
+     "size": 118,
+     "align": "center",
+     "font": "serif",
+     "italic": true,
+     "delay": -100
+    },
+    {
+     "logo": true,
+     "delay": -100
+    },
+    {
+     "text": "Band above your knees, hand on your hip.",
+     "x": 0,
+     "y": 440,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    }
+   ]
+  },
+  {
+   "start": 10.3,
+   "end": 14.8,
+   "pieces": [
+    {
+     "text": "Glute Warm up",
+     "x": 0,
+     "y": 250,
+     "size": 118,
+     "align": "center",
+     "font": "serif",
+     "italic": true,
+     "delay": -100
+    },
+    {
+     "logo": true,
+     "delay": -100
+    },
+    {
+     "text": "Bend your knee, kick your heel back,",
+     "x": 0,
+     "y": 420,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    },
+    {
+     "text": "squeeze your glute.",
+     "x": 0,
+     "y": 490,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    }
+   ]
+  },
+  {
+   "start": 14.8,
+   "end": 18.2,
+   "pieces": [
+    {
+     "text": "Glute Warm up",
+     "x": 0,
+     "y": 250,
+     "size": 118,
+     "align": "center",
+     "font": "serif",
+     "italic": true,
+     "delay": -100
+    },
+    {
+     "logo": true,
+     "delay": -100
+    },
+    {
+     "text": "Straighten your leg,",
+     "x": 0,
+     "y": 420,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    },
+    {
+     "text": "send it long behind you.",
+     "x": 0,
+     "y": 490,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    }
+   ]
+  },
+  {
+   "start": 18.2,
+   "end": 21.25,
+   "pieces": [
+    {
+     "text": "Glute Warm up",
+     "x": 0,
+     "y": 250,
+     "size": 118,
+     "align": "center",
+     "font": "serif",
+     "italic": true,
+     "delay": -100
+    },
+    {
+     "logo": true,
+     "delay": -100
+    },
+    {
+     "text": "Hinge forward, reach your arm in front.",
+     "x": 0,
+     "y": 440,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    }
+   ]
+  },
+  {
+   "start": 21.25,
+   "end": 26.35,
+   "pieces": [
+    {
+     "text": "Glute Warm up",
+     "x": 0,
+     "y": 250,
+     "size": 118,
+     "align": "center",
+     "font": "serif",
+     "italic": true,
+     "delay": -100
+    },
+    {
+     "logo": true,
+     "delay": -100
+    },
+    {
+     "text": "Single count.",
+     "x": 0,
+     "y": 420,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    },
+    {
+     "text": "Lower, lift, lower, lift.",
+     "x": 0,
+     "y": 490,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    }
+   ]
+  },
+  {
+   "start": 26.35,
+   "end": 30.3,
+   "pieces": [
+    {
+     "text": "Glute Warm up",
+     "x": 0,
+     "y": 250,
+     "size": 118,
+     "align": "center",
+     "font": "serif",
+     "italic": true,
+     "delay": -100
+    },
+    {
+     "logo": true,
+     "delay": -100
+    },
+    {
+     "text": "Turn away, lift your leg back and out.",
+     "x": 0,
+     "y": 440,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    }
+   ]
+  },
+  {
+   "start": 30.3,
+   "end": 32.85,
+   "pieces": [
+    {
+     "text": "Glute Warm up",
+     "x": 0,
+     "y": 250,
+     "size": 118,
+     "align": "center",
+     "font": "serif",
+     "italic": true,
+     "delay": -100
+    },
+    {
+     "logo": true,
+     "delay": -100
+    },
+    {
+     "text": "Press into the band. Hold it there.",
+     "x": 0,
+     "y": 440,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    }
+   ]
+  },
+  {
+   "start": 32.85,
+   "end": 35.2,
+   "pieces": [
+    {
+     "text": "Glute Warm up",
+     "x": 0,
+     "y": 250,
+     "size": 118,
+     "align": "center",
+     "font": "serif",
+     "italic": true,
+     "delay": -100
+    },
+    {
+     "logo": true,
+     "delay": -100
+    },
+    {
+     "text": "Release, shake it out.",
+     "x": 0,
+     "y": 440,
+     "size": 50,
+     "align": "center",
+     "font": "sub"
+    }
+   ]
+  },
+  {
+   "start": 35.2,
+   "end": 36.3,
+   "pieces": [
+    {
+     "text": "Glute Warm up",
+     "x": 0,
+     "y": 250,
+     "size": 118,
+     "align": "center",
+     "font": "serif",
+     "italic": true,
+     "delay": -100
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  }
+ ]
+}
