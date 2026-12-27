@@ -20,19 +20,17 @@
      "text": "POV: you were",
      "x": 0,
      "y": 330,
-     "size": 78,
+     "size": 66,
      "align": "center",
-     "font": "serif",
-     "italic": true
+     "weight": 700
     },
     {
      "text": "on the rowing team",
      "x": 0,
      "y": 420,
-     "size": 78,
+     "size": 66,
      "align": "center",
-     "font": "serif",
-     "italic": true
+     "weight": 700
     },
     {
      "logo": true,
@@ -48,10 +46,9 @@
      "text": "Rowers face backward.",
      "x": 0,
      "y": 380,
-     "size": 78,
+     "size": 66,
      "align": "center",
-     "font": "serif",
-     "italic": true
+     "weight": 700
     },
     {
      "logo": true,
@@ -67,19 +64,17 @@
      "text": "We can't see",
      "x": 0,
      "y": 330,
-     "size": 78,
+     "size": 66,
      "align": "center",
-     "font": "serif",
-     "italic": true
+     "weight": 700
     },
     {
      "text": "the finish line.",
      "x": 0,
      "y": 420,
-     "size": 78,
+     "size": 66,
      "align": "center",
-     "font": "serif",
-     "italic": true
+     "weight": 700
     },
     {
      "logo": true,
@@ -95,19 +90,17 @@
      "text": "So we trust",
      "x": 0,
      "y": 330,
-     "size": 78,
+     "size": 66,
      "align": "center",
-     "font": "serif",
-     "italic": true
+     "weight": 700
     },
     {
      "text": "the One who can.",
      "x": 0,
      "y": 420,
-     "size": 78,
+     "size": 66,
      "align": "center",
-     "font": "serif",
-     "italic": true
+     "weight": 700
     },
     {
      "logo": true,
@@ -123,19 +116,17 @@
      "text": "Wellness isn't just a workout.",
      "x": 0,
      "y": 330,
-     "size": 70,
+     "size": 66,
      "align": "center",
-     "font": "serif",
-     "italic": true
+     "weight": 700
     },
     {
      "text": "It's a lifestyle.",
      "x": 0,
      "y": 420,
-     "size": 70,
+     "size": 66,
      "align": "center",
-     "font": "serif",
-     "italic": true
+     "weight": 700
     },
     {
      "logo": true,
@@ -159,33 +150,33 @@
      "text": "Trust in the LORD with all your heart",
      "x": 0,
      "y": 330,
-     "size": 46,
+     "size": 44,
      "align": "center",
-     "font": "sub"
+     "weight": 700
     },
     {
      "text": "and do not lean on your own understanding.",
      "x": 0,
      "y": 392,
-     "size": 46,
+     "size": 44,
      "align": "center",
-     "font": "sub"
+     "weight": 700
     },
     {
      "text": "In all your ways acknowledge Him,",
      "x": 0,
      "y": 454,
-     "size": 46,
+     "size": 44,
      "align": "center",
-     "font": "sub"
+     "weight": 700
     },
     {
      "text": "and He will make your paths straight.",
      "x": 0,
      "y": 516,
-     "size": 46,
+     "size": 44,
      "align": "center",
-     "font": "sub"
+     "weight": 700
     },
     {
      "logo": true,
