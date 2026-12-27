@@ -1,7 +1,7 @@
 {
  "video": "words-glute.mp4",
- "videoSec": 32.01,
- "durationSec": 32.01,
+ "videoSec": 28.0,
+ "durationSec": 28.0,
  "blur": 0,
  "dim": 0,
  "shadeTop": 0,
@@ -14,7 +14,7 @@
  "scenes": [
   {
    "start": 0,
-   "end": 0.25,
+   "end": 0.2,
    "pieces": [
     {
      "text": "Glute Warm up",
@@ -33,8 +33,8 @@
    ]
   },
   {
-   "start": 0.25,
-   "end": 4.29,
+   "start": 0.2,
+   "end": 4.52,
    "pieces": [
     {
      "text": "Glute Warm up",
@@ -61,8 +61,8 @@
    ]
   },
   {
-   "start": 4.29,
-   "end": 6.84,
+   "start": 4.52,
+   "end": 7.2,
    "pieces": [
     {
      "text": "Glute Warm up",
@@ -89,8 +89,8 @@
    ]
   },
   {
-   "start": 6.84,
-   "end": 10.19,
+   "start": 7.2,
+   "end": 10.8,
    "pieces": [
     {
      "text": "Glute Warm up",
@@ -125,8 +125,8 @@
    ]
   },
   {
-   "start": 10.19,
-   "end": 12.66,
+   "start": 10.8,
+   "end": 13.52,
    "pieces": [
     {
      "text": "Glute Warm up",
@@ -161,8 +161,8 @@
    ]
   },
   {
-   "start": 12.66,
-   "end": 15.34,
+   "start": 13.52,
+   "end": 15.96,
    "pieces": [
     {
      "text": "Glute Warm up",
@@ -189,8 +189,8 @@
    ]
   },
   {
-   "start": 15.34,
-   "end": 19.8,
+   "start": 15.96,
+   "end": 20.04,
    "pieces": [
     {
      "text": "Glute Warm up",
@@ -225,28 +225,8 @@
    ]
   },
   {
-   "start": 19.8,
-   "end": 22.86,
-   "pieces": [
-    {
-     "text": "Glute Warm up",
-     "x": 0,
-     "y": 250,
-     "size": 118,
-     "align": "center",
-     "font": "serif",
-     "italic": true,
-     "delay": -100
-    },
-    {
-     "logo": true,
-     "delay": -100
-    }
-   ]
-  },
-  {
-   "start": 22.86,
-   "end": 25.9,
+   "start": 20.04,
+   "end": 23.18,
    "pieces": [
     {
      "text": "Glute Warm up",
@@ -273,8 +253,28 @@
    ]
   },
   {
-   "start": 25.9,
-   "end": 27.86,
+   "start": 23.18,
+   "end": 23.2,
+   "pieces": [
+    {
+     "text": "Glute Warm up",
+     "x": 0,
+     "y": 250,
+     "size": 118,
+     "align": "center",
+     "font": "serif",
+     "italic": true,
+     "delay": -100
+    },
+    {
+     "logo": true,
+     "delay": -100
+    }
+   ]
+  },
+  {
+   "start": 23.2,
+   "end": 25.24,
    "pieces": [
     {
      "text": "Glute Warm up",
@@ -301,8 +301,8 @@
    ]
   },
   {
-   "start": 27.86,
-   "end": 29.95,
+   "start": 25.24,
+   "end": 27.14,
    "pieces": [
     {
      "text": "Glute Warm up",
@@ -329,8 +329,8 @@
    ]
   },
   {
-   "start": 29.95,
-   "end": 32.01,
+   "start": 27.14,
+   "end": 28.0,
    "pieces": [
     {
      "text": "Glute Warm up",
