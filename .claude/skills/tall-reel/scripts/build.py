@@ -4,7 +4,8 @@ config: {
  "segments": [[start,end],...]   # optional: cut & join (cut at narration pauses)
  "title": {"rows": [["Hook line",140],["second",140]], "kr": "small Korean line", "label": "PART 1" (opt), "end": 3.6},
  "captions": [{"start":s,"end":e,"en":"English sentence","kr":"Korean"}],   # source-video time
- "out": "out/xxx.mp4"
+ "out": "out/xxx.mp4",
+ "caption_bottom": 1270, "maxw": 900   # optional; landscape(letterbox) video: 1380 / 800 (captions in the black band)
 }"""
 import sys,json,os,subprocess,tempfile
 sys.path.insert(0,os.path.dirname(__file__)); from tallkit import *
@@ -18,14 +19,15 @@ t=cfg['title']; T,bot=title_img(t['rows'],t.get('kr'),label=t.get('label')); pri
 shadow(T).save(tmp+'/title.png')
 L=Image.new('RGBA',(1080,1920),(0,0,0,0)); L.alpha_composite(logo(230),((1080-230)//2,235)); shadow(L,150,5).save(tmp+'/logo.png')
 # caption lines
+CB=cfg.get('caption_bottom',1270); MAXW=cfg.get('maxw',900)
 items=[]
 for c in cfg['captions']:
-    lines=fit(c['en'],96,'Medium',900); tot=sum(len(l) for l in lines); a=c['start']
+    lines=phrase_lines(c['en'],96,'Medium',MAXW); tot=sum(len(l) for l in lines); a=c['start']
     for i,l in enumerate(lines):
         b=c['end'] if i==len(lines)-1 else a+(c['end']-c['start'])*len(l)/tot; items.append((a,b,l,c.get('kr',''))); a=b
 for i,(a,b,l,kr) in enumerate(items):
-    C=Image.new('RGBA',(1080,1920),(0,0,0,0)); im=line(l,96,'Medium'); place(C,im,1270-im.height); y=1300
-    for kl in (fit(kr,46,'Medium',880) if kr else []):
+    C=Image.new('RGBA',(1080,1920),(0,0,0,0)); im=line(l,96,'Medium'); place(C,im,CB-im.height); y=CB+30
+    for kl in (fit(kr,46,'Medium',MAXW-20) if kr else []):
         km=line(kl,46,'Medium'); place(C,km,y); y+=km.height+16
     shadow(C,160,6).save(tmp+f'/c{i:03d}.png')
 # cut

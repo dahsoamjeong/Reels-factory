@@ -1,0 +1,143 @@
+{
+ "video": "public/barre-ep02.mp4",
+ "title": {
+  "label": "EP.02",
+  "rows": [
+   [
+    "What Are People",
+    120
+   ],
+   [
+    "Really Looking For?",
+    120
+   ]
+  ],
+  "kr": "Beyond fitness. Beyond the workout.",
+  "end": 5.6
+ },
+ "captions": [
+  {
+   "start": 5.8,
+   "end": 10.5,
+   "en": "These days, I've been thinking a lot about what people really want from wellness.",
+   "kr": "요즘 나는 사람들이 웰니스에서 진짜 원하는 것이 무엇인지 자주 생각한다."
+  },
+  {
+   "start": 10.8,
+   "end": 12.5,
+   "en": "Look at the rise of HYROX.",
+   "kr": "HYROX의 인기를 한번 생각해 보자."
+  },
+  {
+   "start": 12.8,
+   "end": 16.25,
+   "en": "It's not just about getting stronger or running faster.",
+   "kr": "단순히 더 강해지거나 더 빨리 달리는 것만은 아니다."
+  },
+  {
+   "start": 16.25,
+   "end": 22.7,
+   "en": "People train together, challenge themselves, cheer each other on, and celebrate what they've achieved.",
+   "kr": "사람들은 함께 훈련하고, 서로에게 도전하고, 응원하고, 함께 이뤄낸 성취를 축하한다."
+  },
+  {
+   "start": 23.0,
+   "end": 25.7,
+   "en": "And I think there's something meaningful behind that.",
+   "kr": "나는 그 안에 의미 있는 변화가 있다고 생각한다."
+  },
+  {
+   "start": 25.9,
+   "end": 28.2,
+   "en": "People don't just want to work out.",
+   "kr": "사람들은 단순히 운동만 하고 싶은 게 아닐지도 모른다."
+  },
+  {
+   "start": 28.6,
+   "end": 30.0,
+   "en": "They want to feel connected.",
+   "kr": "누군가와 연결되고 싶고,"
+  },
+  {
+   "start": 30.2,
+   "end": 33.0,
+   "en": "They want to challenge themselves with others,",
+   "kr": "함께 도전하고 싶고,"
+  },
+  {
+   "start": 33.0,
+   "end": 34.6,
+   "en": "belong to a community,",
+   "kr": "어떤 공동체에 속해 있다는 느낌을 받고 싶고,"
+  },
+  {
+   "start": 34.6,
+   "end": 37.5,
+   "en": "and be part of something bigger than themselves.",
+   "kr": "나보다 더 큰 무언가의 일부가 되고 싶은 것이다."
+  },
+  {
+   "start": 38.0,
+   "end": 40.6,
+   "en": "To me, this is an interesting shift.",
+   "kr": "나는 이것이 흥미로운 변화라고 생각한다."
+  },
+  {
+   "start": 40.6,
+   "end": 44.7,
+   "en": "Wellness is becoming more than just an individual routine.",
+   "kr": "웰니스가 더 이상 개인의 운동 습관에만 머무르지 않고 있다."
+  },
+  {
+   "start": 44.7,
+   "end": 50.4,
+   "en": "It's also about shared experiences, human connection, and a sense of belonging.",
+   "kr": "함께하는 경험, 사람과의 연결, 소속감까지 포함하는 방향으로 확장되고 있는 것이다."
+  },
+  {
+   "start": 50.9,
+   "end": 54.6,
+   "en": "And that's something I've been thinking about while building Soaming Lab.",
+   "kr": "그리고 이것이 내가 소밍랩을 만들어가면서 계속 고민하는 부분이기도 하다."
+  },
+  {
+   "start": 54.8,
+   "end": 58.3,
+   "en": "I want to create wellness experiences that bring people together.",
+   "kr": "나는 사람들이 함께할 수 있는 웰니스 경험을 만들고 싶다."
+  },
+  {
+   "start": 58.5,
+   "end": 66.1,
+   "en": "Not just through movement, but through different activities, meaningful connections, and moments of self-discovery.",
+   "kr": "움직임뿐만 아니라 다양한 활동과 의미 있는 관계, 자신을 발견하는 순간들을 통해서 말이다."
+  },
+  {
+   "start": 66.3,
+   "end": 71.7,
+   "en": "I want people to walk away with more than just a good workout or a nice photo.",
+   "kr": "사람들이 좋은 운동을 했다는 만족감이나 예쁜 사진 한 장만 가지고 돌아가는 것이 아니라,"
+  },
+  {
+   "start": 71.7,
+   "end": 76.8,
+   "en": "I want them to take something meaningful back into their everyday lives.",
+   "kr": "자신의 일상에 가져갈 무언가를 발견했으면 좋겠다."
+  },
+  {
+   "start": 77.2,
+   "end": 80.85,
+   "en": "That's the kind of wellness I'm interested in creating.",
+   "kr": "내가 만들고 싶은 웰니스는 그런 것이다."
+  },
+  {
+   "start": 80.85,
+   "end": 84.4,
+   "en": "And that's what I'm working towards with Soaming Lab.",
+   "kr": "그리고 지금 소밍랩을 통해 그 방향을 만들어가고 있다."
+  }
+ ],
+ "caption_bottom": 470,
+ "maxw": 900,
+ "out": "out/barre-ep02.mp4"
+}

@@ -46,3 +46,15 @@ def title_img(rows,kr=None,top=236,label=None):
     return T,bottom
 def logo(width):
     lg=Image.open(LOGO).convert('RGBA'); lg=lg.crop(lg.getbbox()); return lg.resize((width,round(lg.height*width/lg.width)),Image.LANCZOS)
+
+import re as _re
+def phrase_lines(t,size,weight,maxw):
+    """Break at commas/periods first, then by width; merge short clauses that fit together."""
+    W=lambda x:line(x,size,weight).width
+    parts=[x.strip() for x in _re.split(r'(?<=[,.;?!])\s+',t) if x.strip()]
+    out=[]
+    for p in parts:
+        if W(p)>maxw: out+=fit(p,size,weight,maxw)
+        elif out and W(out[-1]+' '+p)<=maxw and not out[-1].endswith(('.','?','!')) and len(p)<14: out[-1]+=' '+p
+        else: out.append(p)
+    return out
