@@ -7,10 +7,10 @@ code=src.split('TEND=6.3')[0].split('# title')[0]+'\n'+src.split('# title')[1].s
 code=code.replace("shadow(C,160,6).save(D+f'sl/w{i:02d}.png')","pass").replace("shadow(T,170,7).save(D+'sl/tallT_w.png')","pass")
 g={}; exec(code,g); items=g['items']
 W=(255,255,255,255); V='/home/user/Reels-factory/public/words-sl27.mp4'
-EP=[('ep1',[(22.35,28.95),(35.55,40.9),(43.2,58.6)],[("AI is changing",128),("everything.",128),("Here's what I'm keeping.",72)],"AI가 모든 걸 바꾸는 시대, 내가 지키는 것"),
+EP=[('ep1',[(22.35,28.95),(35.55,40.9),(43.2,58.6)],[("AI is changing",116),("everything.",116),("Here's what I'm keeping.",66)],"AI가 모든 걸 바꾸는 시대, 내가 지키는 것"),
     ('ep2',[(6.3,12.95),(63.45,85.4)],[("My vision",150),("for 2027",150)],"2027년, 소밍랩의 비전")]
 for name,segs,rows,kr in EP:
-    T=Image.new('RGBA',(1080,1920),(0,0,0,0)); y=240
+    T=Image.new('RGBA',(1080,1920),(0,0,0,0)); y=232
     for t,s in rows:
         im=line(t,s,'Bold',W,track=-0.01); bb=im.getbbox(); im=im.crop((0,bb[1],im.width,bb[3])); place(T,im,y); y+=im.height+(30 if s<100 else 22)
     k=line(kr,46,'Medium'); bb=k.getbbox(); k=k.crop((0,bb[1],k.width,bb[3])); place(T,k,y+12); print(name,'bottom',y+12+k.height)
