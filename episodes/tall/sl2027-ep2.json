@@ -1,0 +1,210 @@
+{
+ "video": "public/words-sl27.mp4",
+ "segments": [
+  [
+   6.3,
+   12.95
+  ],
+  [
+   63.45,
+   85.4
+  ]
+ ],
+ "title": {
+  "rows": [
+   [
+    "My vision",
+    150
+   ],
+   [
+    "for 2027",
+    150
+   ]
+  ],
+  "kr": "2027년, 소밍랩의 비전",
+  "end": 3.6
+ },
+ "captions": [
+  {
+   "start": 6.4,
+   "end": 9.07,
+   "en": "Recently, I've started working on a new project",
+   "kr": "최근 15년간 기업교육 분야에서"
+  },
+  {
+   "start": 9.07,
+   "end": 11.85,
+   "en": "with an instructor who has 15 years of experience",
+   "kr": "경험을 쌓아온 강사님과"
+  },
+  {
+   "start": 11.85,
+   "end": 13.1,
+   "en": "in corporate training.",
+   "kr": "새로운 프로젝트를 시작했습니다."
+  },
+  {
+   "start": 13.15,
+   "end": 14.75,
+   "en": "We first met four years ago,",
+   "kr": "4년 전 처음 만났던 인연이"
+  },
+  {
+   "start": 14.75,
+   "end": 18.33,
+   "en": "and it's exciting to finally bring our shared values and vision",
+   "kr": "같은 가치관과 비전을 바탕으로"
+  },
+  {
+   "start": 18.33,
+   "end": 20.5,
+   "en": "into something we can create together.",
+   "kr": "실제 협업으로 이어지게 되어 무척 설렙니다."
+  },
+  {
+   "start": 22.4,
+   "end": 24.55,
+   "en": "We're living in a time of rapid change.",
+   "kr": "우리는 지금 빠르게 변화하는 시대를 살아가고 있습니다."
+  },
+  {
+   "start": 24.55,
+   "end": 26.75,
+   "en": "AI is transforming how we work and live,",
+   "kr": "AI는 일하고 살아가는 방식을 바꾸고 있고,"
+  },
+  {
+   "start": 26.8,
+   "end": 28.9,
+   "en": "making the future feel more uncertain.",
+   "kr": "미래의 불확실성도 커지고 있습니다."
+  },
+  {
+   "start": 29.05,
+   "end": 31.05,
+   "en": "At the same time, wellness is moving",
+   "kr": "동시에 웰니스도"
+  },
+  {
+   "start": 31.05,
+   "end": 32.94,
+   "en": "beyond weight loss and appearance,",
+   "kr": "단순한 체중 감량과 외모 관리를 넘어"
+  },
+  {
+   "start": 32.94,
+   "end": 35.5,
+   "en": "toward longevity, health, and quality of life.",
+   "kr": "건강수명과 삶의 질을 중요하게 생각하는 방향으로 변화하고 있습니다."
+  },
+  {
+   "start": 35.6,
+   "end": 37.99,
+   "en": "I believe the more technology advances,",
+   "kr": "기술이 발전할수록 오히려"
+  },
+  {
+   "start": 37.99,
+   "end": 41.0,
+   "en": "the more we need to care for what makes us human.",
+   "kr": "우리를 인간답게 만드는 것들을 더 잘 돌봐야 한다고 생각합니다."
+  },
+  {
+   "start": 43.35,
+   "end": 47.1,
+   "en": "To me, wellness is not just about exercise or healthy habits.",
+   "kr": "저에게 웰니스는 단순히 운동하거나 건강한 습관을 만드는 것이 아닙니다."
+  },
+  {
+   "start": 47.2,
+   "end": 48.99,
+   "en": "It's about understanding ourselves",
+   "kr": "나 자신을 이해하고,"
+  },
+  {
+   "start": 48.99,
+   "end": 51.15,
+   "en": "and learning to live well in our own way.",
+   "kr": "나만의 방식으로 건강하게 살아가는 것입니다."
+  },
+  {
+   "start": 51.25,
+   "end": 53.3,
+   "en": "Through movement, we reconnect with our bodies.",
+   "kr": "움직임을 통해 몸과 다시 연결되고,"
+  },
+  {
+   "start": 53.35,
+   "end": 55.3,
+   "en": "Through writing, we look inward.",
+   "kr": "글쓰기를 통해 내면을 들여다보며,"
+  },
+  {
+   "start": 55.4,
+   "end": 58.75,
+   "en": "And through meaningful connections, we discover new possibilities.",
+   "kr": "사람들과의 의미 있는 연결을 통해 새로운 가능성을 발견하는 것입니다."
+  },
+  {
+   "start": 61.15,
+   "end": 63.55,
+   "en": "That's what I want to create through Soaming Lab.",
+   "kr": "이것이 제가 소밍랩을 통해 만들고 싶은 것입니다."
+  },
+  {
+   "start": 63.6,
+   "end": 66.14,
+   "en": "I want to connect people, brands, and communities",
+   "kr": "한 번의 수업이나 행사로 끝나는 것이 아니라,"
+  },
+  {
+   "start": 66.14,
+   "end": 69.2,
+   "en": "through experiences that go beyond a single class or event,",
+   "kr": "사람과 브랜드, 커뮤니티를 연결하고"
+  },
+  {
+   "start": 69.25,
+   "end": 71.6,
+   "en": "and bring wellness into everyday life.",
+   "kr": "웰니스가 일상에 스며드는 경험을 만들고 싶습니다."
+  },
+  {
+   "start": 71.75,
+   "end": 74.48,
+   "en": "My vision for 2027 is to build a platform",
+   "kr": "2027년에는"
+  },
+  {
+   "start": 74.48,
+   "end": 77.55,
+   "en": "where people, ideas, and talents come together",
+   "kr": "사람과 아이디어, 각자의 재능이 모여"
+  },
+  {
+   "start": 77.55,
+   "end": 79.35,
+   "en": "to create meaningful value.",
+   "kr": "의미 있는 가치를 만들어가는 플랫폼으로 성장하고 싶습니다."
+  },
+  {
+   "start": 79.45,
+   "end": 81.36,
+   "en": "Not just helping people move better,",
+   "kr": "단순히 더 잘 움직이게 하는 것을 넘어,"
+  },
+  {
+   "start": 81.36,
+   "end": 82.9,
+   "en": "but helping them live better.",
+   "kr": "더 나은 삶을 살아가도록 돕는 것."
+  },
+  {
+   "start": 82.95,
+   "end": 85.4,
+   "en": "Move to Find Yourself.",
+   "kr": ""
+  }
+ ],
+ "out": "out/soaminglab-2027-ep2.mp4"
+}
