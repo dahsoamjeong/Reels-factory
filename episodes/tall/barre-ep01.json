@@ -19,127 +19,393 @@
    "start": 2.2,
    "end": 3.4,
    "en": "People often ask me,",
-   "kr": "사람들이 종종 나에게 묻는다."
+   "kr": "사람들이 종종 나에게 묻는다.",
+   "lines": [
+    [
+     "People often ask me,",
+     "사람들이 종종 나에게 묻는다."
+    ]
+   ]
   },
   {
    "start": 3.4,
    "end": 7.1,
    "en": "\"Do you want to be a barre instructor, or do you want to build a business?\"",
-   "kr": "\"바레 강사가 되고 싶은 거예요? 아니면 사업을 하고 싶은 거예요?\""
+   "kr": "\"바레 강사가 되고 싶은 거예요? 아니면 사업을 하고 싶은 거예요?\"",
+   "lines": [
+    [
+     "\"Do you want to be",
+     "\"바레 강사가 되고"
+    ],
+    [
+     "a barre instructor,",
+     "싶은 거예요?"
+    ],
+    [
+     "or do you want to",
+     "아니면 사업을 하고"
+    ],
+    [
+     "build a business?\"",
+     "싶은 거예요?\""
+    ]
+   ]
   },
   {
    "start": 7.5,
    "end": 9.3,
    "en": "And honestly, I want to build a business.",
-   "kr": "솔직히 나는 사업을 하고 싶다."
+   "kr": "솔직히 나는 사업을 하고 싶다.",
+   "lines": [
+    [
+     "And honestly,",
+     "솔직히"
+    ],
+    [
+     "I want to build a business.",
+     "나는 사업을 하고 싶다."
+    ]
+   ]
   },
   {
    "start": 9.8,
    "end": 11.9,
    "en": "But I believe teaching is where I should start.",
-   "kr": "하지만 그 시작은 직접 수업을 하는 것이라고 생각한다."
+   "kr": "하지만 그 시작은 직접 수업을 하는 것이라고 생각한다.",
+   "lines": [
+    [
+     "But I believe teaching",
+     "하지만 그 시작은"
+    ],
+    [
+     "is where I should start.",
+     "직접 수업을 하는 것이라고 생각한다."
+    ]
+   ]
   },
   {
    "start": 12.3,
    "end": 15.4,
    "en": "I've always been someone who loves exploring new things.",
-   "kr": "나는 늘 새로운 것을 탐험하는 사람이었다."
+   "kr": "나는 늘 새로운 것을 탐험하는 사람이었다.",
+   "lines": [
+    [
+     "I've always been someone",
+     "나는 늘"
+    ],
+    [
+     "who loves exploring new things.",
+     "새로운 것을 탐험하는 사람이었다."
+    ]
+   ]
   },
   {
    "start": 15.8,
    "end": 22.1,
    "en": "I've worked in different industries, met people from different backgrounds, and taken on all kinds of challenges.",
-   "kr": "서로 다른 산업에서 일했고, 다양한 배경을 가진 사람들을 만났으며, 여러 가지 도전을 해왔다."
+   "kr": "서로 다른 산업에서 일했고, 다양한 배경을 가진 사람들을 만났으며, 여러 가지 도전을 해왔다.",
+   "lines": [
+    [
+     "I've worked in",
+     "서로 다른"
+    ],
+    [
+     "different industries,",
+     "산업에서 일했고,"
+    ],
+    [
+     "met people from",
+     "다양한 배경을 가진"
+    ],
+    [
+     "different backgrounds,",
+     "사람들을 만났으며,"
+    ],
+    [
+     "and taken on all kinds",
+     "여러 가지"
+    ],
+    [
+     "of challenges.",
+     "도전을 해왔다."
+    ]
+   ]
   },
   {
    "start": 22.6,
    "end": 26.4,
    "en": "And looking back, I realize that none of those experiences were wasted.",
-   "kr": "돌이켜보면 그 어떤 경험도 헛된 것이 아니었다."
+   "kr": "돌이켜보면 그 어떤 경험도 헛된 것이 아니었다.",
+   "lines": [
+    [
+     "And looking back,",
+     "돌이켜보면"
+    ],
+    [
+     "I realize that none of",
+     "그 어떤 경험도"
+    ],
+    [
+     "those experiences were wasted.",
+     "헛된 것이 아니었다."
+    ]
+   ]
   },
   {
    "start": 26.8,
    "end": 31.9,
    "en": "They taught me how to connect people, spot opportunities, and turn ideas into action.",
-   "kr": "그 경험들은 사람을 연결하고, 기회를 발견하고, 아이디어를 행동으로 옮기는 방법을 알려주었다."
+   "kr": "그 경험들은 사람을 연결하고, 기회를 발견하고, 아이디어를 행동으로 옮기는 방법을 알려주었다.",
+   "lines": [
+    [
+     "They taught me how",
+     "그 경험들은"
+    ],
+    [
+     "to connect people,",
+     "사람을 연결하고,"
+    ],
+    [
+     "spot opportunities,",
+     "기회를 발견하고,"
+    ],
+    [
+     "and turn ideas into action.",
+     "아이디어를 행동으로 옮기는 방법을 알려주었다."
+    ]
+   ]
   },
   {
    "start": 32.3,
    "end": 34.7,
    "en": "I'm naturally someone who takes initiative.",
-   "kr": "나는 먼저 움직이는 사람이다."
+   "kr": "나는 먼저 움직이는 사람이다.",
+   "lines": [
+    [
+     "I'm naturally someone",
+     "나는 먼저"
+    ],
+    [
+     "who takes initiative.",
+     "움직이는 사람이다."
+    ]
+   ]
   },
   {
    "start": 35.1,
    "end": 37.5,
    "en": "If I see a possibility, I reach out.",
-   "kr": "가능성이 보이면 직접 연락하고,"
+   "kr": "가능성이 보이면 직접 연락하고,",
+   "lines": [
+    [
+     "If I see a possibility,",
+     "가능성이 보이면"
+    ],
+    [
+     "I reach out.",
+     "직접 연락하고,"
+    ]
+   ]
   },
   {
    "start": 37.6,
    "end": 40.2,
    "en": "If something doesn't work, I find another way.",
-   "kr": "무언가 잘되지 않으면 다른 방법을 찾는다."
+   "kr": "무언가 잘되지 않으면 다른 방법을 찾는다.",
+   "lines": [
+    [
+     "If something doesn't work,",
+     "무언가 잘되지 않으면"
+    ],
+    [
+     "I find another way.",
+     "다른 방법을 찾는다."
+    ]
+   ]
   },
   {
    "start": 40.6,
    "end": 45.1,
    "en": "And when I bring people together, I want everyone to feel welcome and included.",
-   "kr": "그리고 사람들을 모을 때면 모두가 환영받고 함께하고 있다는 느낌을 받았으면 좋겠다."
+   "kr": "그리고 사람들을 모을 때면 모두가 환영받고 함께하고 있다는 느낌을 받았으면 좋겠다.",
+   "lines": [
+    [
+     "And when I bring",
+     "그리고 사람들을"
+    ],
+    [
+     "people together,",
+     "모을 때면"
+    ],
+    [
+     "I want everyone to feel",
+     "모두가 환영받고 함께하고 있다는"
+    ],
+    [
+     "welcome and included.",
+     "느낌을 받았으면 좋겠다."
+    ]
+   ]
   },
   {
    "start": 45.5,
    "end": 49.1,
    "en": "That's the kind of energy I want to bring into everything I do.",
-   "kr": "이것이 내가 하는 모든 일에 가져가고 싶은 에너지다."
+   "kr": "이것이 내가 하는 모든 일에 가져가고 싶은 에너지다.",
+   "lines": [
+    [
+     "That's the kind of energy",
+     "이것이 내가 하는"
+    ],
+    [
+     "I want to bring",
+     "모든 일에"
+    ],
+    [
+     "into everything I do.",
+     "가져가고 싶은 에너지다."
+    ]
+   ]
   },
   {
    "start": 49.5,
    "end": 50.5,
    "en": "So, why barre?",
-   "kr": "그렇다면 왜 바레일까?"
+   "kr": "그렇다면 왜 바레일까?",
+   "lines": [
+    [
+     "So, why barre?",
+     "그렇다면 왜 바레일까?"
+    ]
+   ]
   },
   {
    "start": 50.7,
    "end": 53.5,
    "en": "Because movement is something I genuinely love.",
-   "kr": "움직임은 내가 진심으로 좋아하는 일이기 때문이다."
+   "kr": "움직임은 내가 진심으로 좋아하는 일이기 때문이다.",
+   "lines": [
+    [
+     "Because movement is",
+     "움직임은"
+    ],
+    [
+     "something I genuinely love.",
+     "내가 진심으로 좋아하는 일이기 때문이다."
+    ]
+   ]
   },
   {
    "start": 53.5,
    "end": 59.7,
    "en": "And I see it as a great starting point to meet people, build connections, and create new experiences.",
-   "kr": "그리고 사람들을 만나고, 관계를 만들고, 새로운 경험을 만들어가는 좋은 출발점이라고 생각한다."
+   "kr": "그리고 사람들을 만나고, 관계를 만들고, 새로운 경험을 만들어가는 좋은 출발점이라고 생각한다.",
+   "lines": [
+    [
+     "And I see it as a great",
+     "그리고 사람들을 만나고,"
+    ],
+    [
+     "starting point to meet people,",
+     "관계를 만들고,"
+    ],
+    [
+     "build connections,",
+     "새로운 경험을 만들어가는"
+    ],
+    [
+     "and create new experiences.",
+     "좋은 출발점이라고 생각한다."
+    ]
+   ]
   },
   {
    "start": 60.1,
    "end": 62.7,
    "en": "I don't see myself as just an instructor.",
-   "kr": "나는 나 자신을 단순히 강사라고 생각하지 않는다."
+   "kr": "나는 나 자신을 단순히 강사라고 생각하지 않는다.",
+   "lines": [
+    [
+     "I don't see myself",
+     "나는 나 자신을"
+    ],
+    [
+     "as just an instructor.",
+     "단순히 강사라고 생각하지 않는다."
+    ]
+   ]
   },
   {
    "start": 63.0,
    "end": 67.8,
    "en": "I want to build something bigger through the things I love and the strengths I bring.",
-   "kr": "내가 좋아하는 일과 내가 가진 강점을 통해 더 큰 무언가를 만들고 싶다."
+   "kr": "내가 좋아하는 일과 내가 가진 강점을 통해 더 큰 무언가를 만들고 싶다.",
+   "lines": [
+    [
+     "I want to build something bigger",
+     "내가 좋아하는 일과"
+    ],
+    [
+     "through the things I love",
+     "내가 가진 강점을 통해"
+    ],
+    [
+     "and the strengths I bring.",
+     "더 큰 무언가를 만들고 싶다."
+    ]
+   ]
   },
   {
    "start": 68.0,
    "end": 71.5,
    "en": "I'm still figuring things out, but I'm excited about the process.",
-   "kr": "아직 알아가고 만들어가는 과정이지만, 나는 이 과정이 무척 기대된다."
+   "kr": "아직 알아가고 만들어가는 과정이지만, 나는 이 과정이 무척 기대된다.",
+   "lines": [
+    [
+     "I'm still figuring things out,",
+     "아직 알아가고 만들어가는 과정이지만,"
+    ],
+    [
+     "but I'm excited about the process.",
+     "나는 이 과정이 무척 기대된다."
+    ]
+   ]
   },
   {
    "start": 72.0,
    "end": 75.2,
    "en": "Because for me, this isn't just about finding a job.",
-   "kr": "나에게 이것은 단순히 새로운 직업을 찾는 일이 아니다."
+   "kr": "나에게 이것은 단순히 새로운 직업을 찾는 일이 아니다.",
+   "lines": [
+    [
+     "Because for me,",
+     "나에게"
+    ],
+    [
+     "this isn't just about",
+     "이것은 단순히"
+    ],
+    [
+     "finding a job.",
+     "새로운 직업을 찾는 일이 아니다."
+    ]
+   ]
   },
   {
    "start": 75.5,
    "end": 78.4,
    "en": "It's about creating my own path.",
-   "kr": "나만의 길을 만들어가는 일이다."
+   "kr": "나만의 길을 만들어가는 일이다.",
+   "lines": [
+    [
+     "It's about creating",
+     "나만의 길을"
+    ],
+    [
+     "my own path.",
+     "만들어가는 일이다."
+    ]
+   ]
   }
  ],
  "caption_bottom": 470,

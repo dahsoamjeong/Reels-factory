@@ -22,13 +22,28 @@ L=Image.new('RGBA',(1080,1920),(0,0,0,0)); L.alpha_composite(logo(230),((1080-23
 CB=cfg.get('caption_bottom',1270); MAXW=cfg.get('maxw',900)
 items=[]
 for c in cfg['captions']:
-    lines=phrase_lines(c['en'],96,'Medium',MAXW); tot=sum(len(l) for l in lines); a=c['start']
-    for i,l in enumerate(lines):
-        b=c['end'] if i==len(lines)-1 else a+(c['end']-c['start'])*len(l)/tot; items.append((a,b,l,c.get('kr',''))); a=b
+    if 'lines' in c:   # explicit [en,kr] pairs: Korean moves with each English line (one line each)
+        pairs=c['lines']
+    else:
+        pairs=[(l,c.get('kr','')) for l in phrase_lines(c['en'],96,'Medium',MAXW)]
+        if len(pairs)>1: pairs=[(l,c.get('kr','') if i==0 else '') for i,(l,_) in enumerate(pairs)] if False else pairs
+    tot=sum(len(e) for e,_ in pairs); a=c['start']
+    for i,(e,k) in enumerate(pairs):
+        b_=c['end'] if i==len(pairs)-1 else a+(c['end']-c['start'])*len(e)/tot; items.append((a,b_,e,k)); a=b_
+def fitline(t,size,maxw):
+    while size>40:
+        im=line(t,size,'Medium')
+        if im.width<=maxw: return im
+        size-=4
+    return line(t,size,'Medium')
 for i,(a,b,l,kr) in enumerate(items):
-    C=Image.new('RGBA',(1080,1920),(0,0,0,0)); im=line(l,96,'Medium'); place(C,im,CB-im.height); y=CB+30
-    for kl in (fit(kr,46,'Medium',MAXW-20) if kr else []):
-        km=line(kl,46,'Medium'); place(C,km,y); y+=km.height+16
+    C=Image.new('RGBA',(1080,1920),(0,0,0,0)); im=fitline(l,96,MAXW); place(C,im,CB-im.height); y=CB+30
+    if kr:
+        if any('lines' in c for c in cfg['captions']):
+            km=fitline(kr,46,MAXW-20); place(C,km,y)
+        else:
+            for kl in fit(kr,46,'Medium',MAXW-20):
+                km=line(kl,46,'Medium'); place(C,km,y); y+=km.height+16
     shadow(C,160,6).save(tmp+f'/c{i:03d}.png')
 # cut
 src=V
