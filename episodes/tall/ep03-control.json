@@ -1,0 +1,206 @@
+{
+ "video": "public/ep03-control.mp4",
+ "shade": "top",
+ "title": {
+  "label": "EP.03",
+  "rows": [
+   [
+    "Control What You Can,",
+    112
+   ],
+   [
+    "Anyway.",
+    112
+   ]
+  ],
+  "kr": "그럼에도 불구하고, 통제할 수 있는 것을 통제한다.",
+  "end": 2.7
+ },
+ "captions": [
+  {
+   "start": 2.9,
+   "end": 5.3,
+   "en": "Lately, I’ve been hearing about so many layoffs.",
+   "kr": "요즘 주변에서 권고사직 소식이 참 많이 들린다.",
+   "lines": [
+    [
+     "Lately, I’ve been hearing",
+     "요즘 주변에서"
+    ],
+    [
+     "about so many layoffs.",
+     "권고사직 소식이 참 많이 들린다."
+    ]
+   ]
+  },
+  {
+   "start": 5.8,
+   "end": 10.1,
+   "en": "AI is moving so fast, and the future feels more uncertain than ever.",
+   "kr": "AI는 무서운 속도로 발전하고, 미래는 갈수록 불확실해진다.",
+   "lines": [
+    [
+     "AI is moving so fast,",
+     "AI는 무서운 속도로 발전하고,"
+    ],
+    [
+     "and the future feels",
+     "미래는"
+    ],
+    [
+     "more uncertain than ever.",
+     "갈수록 불확실해진다."
+    ]
+   ]
+  },
+  {
+   "start": 10.7,
+   "end": 13.2,
+   "en": "Sometimes I catch myself thinking,",
+   "kr": "문득 이런 생각이 든다.",
+   "lines": [
+    [
+     "Sometimes I catch myself thinking,",
+     "문득 이런 생각이 든다."
+    ]
+   ]
+  },
+  {
+   "start": 13.6,
+   "end": 15.6,
+   "en": "“What’s the point of even trying?”",
+   "kr": "‘내가 열심히 하면 뭐 해?’",
+   "lines": [
+    [
+     "“What’s the point of even trying?”",
+     "‘내가 열심히 하면 뭐 해?’"
+    ]
+   ]
+  },
+  {
+   "start": 16.1,
+   "end": 18.7,
+   "en": "So I started asking myself different questions.",
+   "kr": "그래서 스스로에게 던지는 질문을 바꿔보기로 했다.",
+   "lines": [
+    [
+     "So I started asking myself",
+     "그래서 스스로에게 던지는 질문을"
+    ],
+    [
+     "different questions.",
+     "바꿔보기로 했다."
+    ]
+   ]
+  },
+  {
+   "start": 19.1,
+   "end": 22.7,
+   "en": "Instead of “It’s over,” I ask, “What can I still do today?”",
+   "kr": "‘어차피 끝났어’ 대신 ‘그럼에도 오늘 내가 할 수 있는 것은?’",
+   "lines": [
+    [
+     "Instead of “It’s over,”",
+     "‘어차피 끝났어’ 대신"
+    ],
+    [
+     "I ask, “What can I still do today?”",
+     "‘그럼에도 오늘 내가 할 수 있는 것은?’"
+    ]
+   ]
+  },
+  {
+   "start": 23.1,
+   "end": 25.2,
+   "en": "Instead of “Everything’s changing,”",
+   "kr": "‘모든 게 변하고 있어’ 대신",
+   "lines": [
+    [
+     "Instead of “Everything’s changing,”",
+     "‘모든 게 변하고 있어’ 대신"
+    ]
+   ]
+  },
+  {
+   "start": 25.4,
+   "end": 27.8,
+   "en": "I ask, “What’s worth holding on to?”",
+   "kr": "‘그럼에도 지켜야 할 가치는 무엇일까?’",
+   "lines": [
+    [
+     "I ask, “What’s worth holding on to?”",
+     "‘그럼에도 지켜야 할 가치는 무엇일까?’"
+    ]
+   ]
+  },
+  {
+   "start": 28.3,
+   "end": 31.1,
+   "en": "I’m learning to let go of what I can’t control",
+   "kr": "통제할 수 없는 것은 내려놓고,",
+   "lines": [
+    [
+     "I’m learning to let go",
+     "통제할 수 없는 것은"
+    ],
+    [
+     "of what I can’t control",
+     "내려놓고,"
+    ]
+   ]
+  },
+  {
+   "start": 31.4,
+   "end": 32.9,
+   "en": "and focus on what I can.",
+   "kr": "통제할 수 있는 것에 집중하는 법을 배우고 있다.",
+   "lines": [
+    [
+     "and focus on what I can.",
+     "통제할 수 있는 것에 집중하는 법을 배우고 있다."
+    ]
+   ]
+  },
+  {
+   "start": 33.2,
+   "end": 36.2,
+   "en": "My mindset. My attitude. My choices.",
+   "kr": "나의 마음가짐, 나의 태도, 나의 선택.",
+   "lines": [
+    [
+     "My mindset.",
+     "나의 마음가짐,"
+    ],
+    [
+     "My attitude.",
+     "나의 태도,"
+    ],
+    [
+     "My choices.",
+     "나의 선택."
+    ]
+   ]
+  },
+  {
+   "start": 36.6,
+   "end": 39.7,
+   "en": "And despite it all, I keep showing up.",
+   "kr": "그럼에도 불구하고, 나는 오늘도 내 몫을 해낸다.",
+   "lines": [
+    [
+     "And despite it all,",
+     "그럼에도 불구하고,"
+    ],
+    [
+     "I keep showing up.",
+     "나는 오늘도 내 몫을 해낸다."
+    ]
+   ]
+  }
+ ],
+ "caption_bottom": 470,
+ "maxw": 900,
+ "out": "out/ep03-control.mp4",
+ "shade_alpha": 0.66,
+ "shade_end": 660
+}

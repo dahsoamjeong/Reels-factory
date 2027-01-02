@@ -5,7 +5,7 @@ config: {
  "title": {"rows": [["Hook line",140],["second",140]], "kr": "small Korean line", "label": "PART 1" (opt), "end": 3.6},
  "captions": [{"start":s,"end":e,"en":"English sentence","kr":"Korean"}],   # source-video time
  "out": "out/xxx.mp4",
- "caption_bottom": 1270, "maxw": 900   # optional; landscape(letterbox) video: 1380 / 800 (captions in the black band)
+ "caption_bottom": 1270, "maxw": 900, "shade": "top"(opt)   # optional; landscape(letterbox) video: 1380 / 800 (captions in the black band)
 }"""
 import sys,json,os,subprocess,tempfile
 sys.path.insert(0,os.path.dirname(__file__)); from tallkit import *
@@ -13,7 +13,10 @@ cfg=json.load(open(sys.argv[1])); tmp=tempfile.mkdtemp()
 def P(p): return p if os.path.isabs(p) else os.path.join(ROOT,p)
 V=P(cfg['video']); segs=cfg.get('segments')
 # layers
-grad(np.maximum(np.clip((420-Y)/180,0,1)*0.3,np.exp(-((Y-1300)/190)**2)*0.42)).save(tmp+'/base.png')
+if cfg.get('shade')=='top':   # captions in the top area (face lower in frame): darken top only
+    grad(np.clip((cfg.get('shade_end',640)-Y)/260,0,1)*cfg.get('shade_alpha',0.45)).save(tmp+'/base.png')
+else:
+    grad(np.maximum(np.clip((420-Y)/180,0,1)*0.3,np.exp(-((Y-1300)/190)**2)*0.42)).save(tmp+'/base.png')
 grad(np.clip((680-Y)/320,0,1)*0.42).save(tmp+'/tshade.png')
 t=cfg['title']; T,bot=title_img(t['rows'],t.get('kr'),label=t.get('label')); print('title bottom',bot,'(keep above the head)')
 shadow(T).save(tmp+'/title.png')
