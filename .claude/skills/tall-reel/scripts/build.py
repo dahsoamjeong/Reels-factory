@@ -68,5 +68,7 @@ for i,_,_ in caps: cmd+=['-i',tmp+f'/c{i:03d}.png']
 fc=f"[0:v][1:v]overlay[w];[2:v][3:v]overlay,fade=t=out:st={TE-0.4}:d=0.4:alpha=1[tt];[w][tt]overlay=enable='lte(t,{TE})'[v0];"
 for k,(i,a,b) in enumerate(caps): fc+=f"[v{k}][{k+5}:v]overlay=enable='between(t,{a:.2f},{b-0.01:.2f})'[v{k+1}];"
 fc+=f"[v{len(caps)}][4:v]overlay=enable='gt(t,{TE})'[out]"
-cmd+=['-filter_complex',fc,'-map','[out]','-map','0:a','-c:v','libx264','-crf','19','-preset','veryfast','-threads','4','-c:a','aac','-b:a','192k',P(cfg['out'])]
+fc=fc.replace('[out]','[o0]')+';[o0]scale=in_range=auto:out_range=tv,format=yuv420p[out]'
+# Instagram-safe: standard yuv420p (not yuvj420p, which glitched in the IG editor), fixed 1s keyframes, faststart
+cmd+=['-filter_complex',fc,'-map','[out]','-map','0:a','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:v','libx264','-profile:v','high','-level','4.1','-preset','medium','-b:v','9M','-maxrate','11M','-bufsize','18M','-g','30','-keyint_min','30','-sc_threshold','0','-r','30','-movflags','+faststart','-threads','4','-c:a','aac','-b:a','192k','-ar','48000',P(cfg['out'])]
 subprocess.run(cmd,check=True); print('done',cfg['out'],len(caps),'caption lines')
