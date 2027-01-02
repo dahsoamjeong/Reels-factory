@@ -1,0 +1,44 @@
+{
+ "image": "cover-words-05.jpg",
+ "shadeTop": 0.85,
+ "shadeTopEnd": 800,
+ "shadeBottom": 0,
+ "brightness": 1.05,
+ "pieces": [
+  {
+   "text": "pov:",
+   "x": 90,
+   "y": 260,
+   "size": 64
+  },
+  {
+   "text": "교원 역량연수",
+   "x": 90,
+   "y": 366,
+   "size": 118
+  },
+  {
+   "text": "초등학교 선생님들",
+   "x": 150,
+   "y": 522,
+   "size": 118,
+   "align": "right"
+  },
+  {
+   "text": "수업 끝나고",
+   "x": 90,
+   "y": 1180,
+   "size": 124
+  },
+  {
+   "text": "한 단어로 말하면",
+   "x": 150,
+   "y": 1342,
+   "size": 124,
+   "align": "right"
+  },
+  {
+   "logo": true
+  }
+ ]
+}

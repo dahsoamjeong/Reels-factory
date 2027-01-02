@@ -1,0 +1,25 @@
+{
+ "image": "cover-words-2co4.jpg",
+ "pieces": [
+  {
+   "text": "2 CORINTHIANS 4:8",
+   "x": 0,
+   "y": 360,
+   "size": 34,
+   "align": "center",
+   "font": "caps"
+  },
+  {
+   "text": "Not crushed.",
+   "x": 0,
+   "y": 415,
+   "size": 150,
+   "align": "center",
+   "font": "serif",
+   "italic": true
+  },
+  {
+   "logo": true
+  }
+ ]
+}

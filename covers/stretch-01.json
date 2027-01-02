@@ -1,0 +1,36 @@
+{
+ "image": "cover-stretch-01.jpg",
+ "shadeTop": 0,
+ "shadeBottom": 0,
+ "brightness": 1,
+ "pieces": [
+  {
+   "text": "2 MINUTES",
+   "x": 0,
+   "y": 250,
+   "size": 30,
+   "align": "center",
+   "font": "caps"
+  },
+  {
+   "text": "Seated Stretch",
+   "x": 0,
+   "y": 305,
+   "size": 118,
+   "align": "center",
+   "font": "serif",
+   "italic": true
+  },
+  {
+   "text": "you can do right in your chair",
+   "x": 0,
+   "y": 1375,
+   "size": 50,
+   "align": "center",
+   "font": "sub"
+  },
+  {
+   "logo": true
+  }
+ ]
+}

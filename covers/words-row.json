@@ -1,0 +1,24 @@
+{
+ "image": "cover-words-row.jpg",
+ "pieces": [
+  {
+   "text": "Rowers can't see",
+   "x": 0,
+   "y": 320,
+   "size": 112,
+   "align": "center",
+   "weight": 700
+  },
+  {
+   "text": "the finish line.",
+   "x": 0,
+   "y": 455,
+   "size": 112,
+   "align": "center",
+   "weight": 700
+  },
+  {
+   "logo": true
+  }
+ ]
+}
